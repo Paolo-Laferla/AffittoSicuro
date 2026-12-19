@@ -1,7 +1,4 @@
 // Types shared by the rules engine.
-// A "type" in TypeScript describes the shape of a value. The compiler checks
-// that every object we pass around has these fields, so typos become errors
-// before the code ever runs.
 
 /** How strongly a signal points to a scam. */
 export type Weight = 'high' | 'medium' | 'low';

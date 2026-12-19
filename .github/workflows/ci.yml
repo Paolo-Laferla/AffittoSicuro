@@ -1,5 +1,4 @@
-# Runs on every push: type check, tests, build.
-# On the main branch it also publishes the site to GitHub Pages.
+# Type check, test and build on every push; deploy to GitHub Pages from main.
 name: CI
 
 on:

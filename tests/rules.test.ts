@@ -1,7 +1,4 @@
-// Tests for the rules engine. Run them with: npm test
-// Each `it(...)` is one example: a listing and the result we expect.
-// When a scam slips through in real life, add it here first, watch the test
-// fail, then fix the phrase list until it passes.
+// Tests for the rules engine. When a real scam slips through, add it here first.
 
 import { describe, expect, it } from 'vitest';
 import { checkListing, isPriceTooLow } from '../src/lib/rules/check';

@@ -1,6 +1,4 @@
-// All the words shown on the page, in Italian and English.
-// Keeping text out of the components means a translator (or you) can change
-// wording without touching any logic.
+// All text shown on the page, in Italian and English.
 
 export type Lang = 'it' | 'en';
 

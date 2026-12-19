@@ -1,15 +1,8 @@
 // Phrase lists for the text-based signals, in Italian and English.
 //
-// These are "data, not code": to catch a new scam wording, add a regular
-// expression here and a test case in tests/rules.test.ts. No other file changes.
-//
-// Quick regular-expression reminder:
-//   \s+        one or more spaces or line breaks
-//   (a|b)      either "a" or "b"
-//   [eè]       the letter e, with or without accent
-//   ?          the thing before is optional
-//   .{0,40}    any 0 to 40 characters (keeps two words "near" each other)
-// All patterns are matched case-insensitively.
+// To catch a new scam wording, add a regular expression here and a test case
+// in tests/rules.test.ts. Patterns are case-insensitive; `.{0,40}` keeps two
+// words near each other.
 
 import type { Weight } from './types';
 

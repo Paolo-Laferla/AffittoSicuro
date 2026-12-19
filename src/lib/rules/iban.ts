@@ -1,6 +1,4 @@
-// IBAN helpers. An IBAN is a bank account number: two letters for the country
-// (IT for Italy), two check digits, then the account. The check digits let us
-// spot a mistyped or invented IBAN with the "mod 97" rule from ISO 13616.
+// IBAN helpers: find IBANs in text and validate their check digits (ISO 13616, mod 97).
 
 import type { TextMatch } from './types';
 

@@ -1,10 +1,3 @@
-<!--
-  The whole page. A .svelte file has three parts:
-  1. <script>: the logic, in TypeScript.
-  2. The HTML in the middle, with {curly braces} to show values.
-  3. <style>: CSS that only applies to this file.
-  $state(...) marks a value that, when it changes, updates the page by itself.
--->
 <script lang="ts">
   import { checkListing } from './lib/rules/check';
   import type { CheckResult, PaymentMethod } from './lib/rules/types';
@@ -18,7 +11,7 @@
   let result: CheckResult | null = $state(null);
 
   function runCheck(event: SubmitEvent) {
-    event.preventDefault(); // stop the browser from reloading the page
+    event.preventDefault();
     result = checkListing({ text, payment, paymentBeforeVisit, offeredCall });
   }
 

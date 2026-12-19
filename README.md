@@ -38,8 +38,6 @@ npm run check   # type check
 npm run build   # production build in dist/
 ```
 
-New to TypeScript or Svelte? Start with [LEARNING.md](LEARNING.md).
-
 ## Project layout
 
 ```

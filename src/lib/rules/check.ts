@@ -1,6 +1,5 @@
 // The rules engine: takes what the user told us about a listing and returns
-// a risk level with the reasons. It is a "pure function": same input, same
-// output, no network, no storage. That makes it easy to test and to trust.
+// a risk level with the reasons. Pure function: no network, no storage.
 
 import { findIbans, ibanCountry, isValidIban } from './iban';
 import { PHRASE_SIGNALS } from './phrases';
@@ -16,8 +15,7 @@ export const PRICE_TOLERANCE = 0.7; // 30% below the minimum
 const LOCAL_IBAN_COUNTRIES = ['IT', 'SM', 'VA'];
 
 export function checkListing(input: ListingInput): CheckResult {
-  // A Map keeps one finding per signal id, so two reasons for the same
-  // signal (a phrase and a form answer) show up once, not twice.
+  // One finding per signal id, even when a phrase and a form answer both trigger it.
   const findings = new Map<string, Finding>();
 
   const add = (id: string, weight: Weight, matches: TextMatch[] = []) => {
@@ -72,7 +70,6 @@ export function overallLevel(findings: Finding[]): RiskLevel {
 function findPhrases(text: string, patterns: RegExp[]): TextMatch[] {
   const matches: TextMatch[] = [];
   for (const pattern of patterns) {
-    // The "g" flag lets matchAll find every occurrence, not just the first.
     const global = new RegExp(pattern.source, pattern.flags.includes('g') ? pattern.flags : pattern.flags + 'g');
     for (const m of text.matchAll(global)) {
       // Patterns often stop mid-word ("interessat" catches "interessate" and
