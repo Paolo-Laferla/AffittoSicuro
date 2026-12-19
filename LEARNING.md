@@ -21,6 +21,22 @@ TypeScript + Svelte  -->  plain JavaScript + CSS + HTML -->  paolo-laferla.githu
 | **Vite** | The build tool and development server. Compiles TypeScript and Svelte, reloads the page as you save. | `npm run dev`, `npm run build` |
 | **Vitest** | The test runner, like pytest. | `npm test`, `tests/` |
 
+## Why it is built this way
+
+Every choice below was made for this project's constraints: zero cost, a solo developer, a usable product fast, and a portfolio that shows good engineering.
+
+| Decision | Why | Alternative not taken |
+| --- | --- | --- |
+| Static website, no server | Free to host forever, nothing to keep running, and users' text never leaves their browser (a privacy promise we can actually keep) | A Python backend (Flask/FastAPI): needs hosting, costs money or sleeps on free tiers |
+| GitHub Pages | Free, deploys from the same repo, already used for portfolio work | Netlify or Vercel: also free, but one more account to manage |
+| TypeScript, not plain JavaScript | Catches typos and wrong shapes before users see them; widely asked for in job ads | JavaScript: faster to start, more bugs later |
+| Svelte | Less code than React for the same page, easy to read for a beginner, compiles to small files (this page is about 23 kB) | React: more jobs ask for it, but more concepts to learn at once |
+| Vite | The standard build tool for modern front ends; starts in milliseconds | Webpack: older and slower to configure |
+| Rules (regular expressions), not machine learning, as the core | No training data exists yet, rules are explainable ("we flagged this sentence"), and police warnings already list the signals | A trained model: needs thousands of labelled scam listings we don't have |
+| AI step later, on Cloudflare Workers AI | Reads long chats the rules miss; the free plan blocks extra requests instead of charging, and Cloudflare doesn't train on inputs | Gemini or OpenAI APIs: free tiers may use inputs for training, or cost money |
+| Vitest for tests | Works with Vite out of the box, same syntax as the popular Jest | Jest: needs extra setup for TypeScript |
+| MIT licence | Lets employers and others read and reuse the code freely | No licence: legally, nobody may reuse it |
+
 ## Milestone 1: the rules engine
 
 ### TypeScript in five minutes
@@ -113,6 +129,24 @@ Open `src/App.svelte`. A Svelte file has three parts:
 - `onclick={() => ...}` and `onsubmit={...}` attach event handlers.
 
 Try it: run `npm run dev`, open the address it prints, change a word in `src/lib/i18n.ts`, and save. The page updates without reloading.
+
+## File by file
+
+| File | What it does |
+| --- | --- |
+| `index.html` | The single HTML page. It only has an empty `<div id="app">` and loads `src/main.ts`. |
+| `src/main.ts` | Starts the app: mounts `App.svelte` into that div. |
+| `src/App.svelte` | The page: form, result, next steps. Calls `checkListing()` when you press the button. |
+| `src/app.css` | Page-wide styles (font, colours). |
+| `src/lib/i18n.ts` | Every sentence shown on the page, in Italian and English. |
+| `src/lib/rules/*.ts` | The rules engine (see Milestone 1). |
+| `tests/rules.test.ts` | Examples of scam and genuine listings with the expected verdict. |
+| `package.json` | Project name, the npm commands (`dev`, `build`, `test`, `check`) and the packages used. |
+| `package-lock.json` | Exact versions of every package, so everyone installs the same thing. Never edit by hand. |
+| `vite.config.ts` | Build settings. `base` is the address prefix GitHub Pages uses. |
+| `svelte.config.js`, `tsconfig*.json` | Settings for the Svelte compiler and the type checker. Rarely touched. |
+| `.github/workflows/ci.yml` | The CI recipe GitHub runs on every push (see Deployment). |
+| `public/favicon.svg` | The tab icon. Files in `public/` are copied as they are. |
 
 ## Deployment
 
