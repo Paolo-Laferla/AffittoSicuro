@@ -1,0 +1,65 @@
+# AffittoSicuro
+
+**Check a rental listing for scam warning signs before you pay.**
+Paste the listing and the landlord's messages, and AffittoSicuro tells you which warning signs it found and what to verify next. Built for students and young people renting in Milan, Rome and Bologna, in Italian and English.
+
+Live site: https://paolo-laferla.github.io/AffittoSicuro/
+
+## What it checks
+
+| Signal | Weight |
+| --- | --- |
+| Money asked before a viewing or a signed contract | High |
+| Landlord abroad, can't show the flat, keys by courier | High |
+| Untraceable payment (prepaid top-up, money transfer, crypto, gift cards) | High |
+| Rent far below the area's market value (OMI data, coming soon) | High |
+| Pressure to decide fast | Medium |
+| ID documents asked before a viewing | Medium |
+| No phone or video call offered | Medium |
+| Foreign or invalid IBAN | Medium |
+| Listing from social media or unverified classifieds | Low |
+| No registered contract | Low |
+
+Any high signal gives a high-risk verdict. A low verdict never means "safe": it only means no warning signs were found.
+
+## Privacy
+
+The check runs entirely in your browser. Nothing you paste is stored or sent anywhere.
+
+## Development
+
+Requires Node.js 22.
+
+```sh
+npm install
+npm run dev     # local site at http://localhost:5173/AffittoSicuro/
+npm test        # rules engine tests
+npm run check   # type check
+npm run build   # production build in dist/
+```
+
+New to TypeScript or Svelte? Start with [LEARNING.md](LEARNING.md).
+
+## Project layout
+
+```
+src/lib/rules/   the rules engine (pure TypeScript, no UI)
+  phrases.ts     scam phrases in Italian and English: add new ones here
+  check.ts       combines all signals into a verdict
+  iban.ts        IBAN validation
+src/lib/i18n.ts  all text shown on the page, in Italian and English
+src/App.svelte   the page
+tests/           tests for the rules engine
+```
+
+## Roadmap
+
+1. Rules engine with tests (done)
+2. Price check against official OMI rent values for Milan, Rome and Bologna
+3. Polished page, first public release
+4. AI reading of long chats with Cloudflare Workers AI (free tier)
+5. Share with students, collect feedback, tune the rules
+
+## Licence
+
+MIT

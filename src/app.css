@@ -1,0 +1,8 @@
+:root {
+  font: 17px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+  color: #1c1b1f;
+  background: #fafafa;
+}
+body { margin: 0; }
+a { color: #0b57d0; }
