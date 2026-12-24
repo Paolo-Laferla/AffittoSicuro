@@ -23,6 +23,8 @@ export const PHRASE_SIGNALS: PhraseSignal[] = [
       /(deposit|advance|first month).{0,40}(reserve|hold|secure|book)/i,
       /(reserve|hold|secure|book)\w*.{0,40}(deposit|advance payment)/i,
       /(pagare|pay)\w*.{0,30}(prima (della|di) (visita|vedere)|before (the )?(viewing|visit))/i,
+      /per non perdere.{0,60}(anticipo|caparra|bonifico|acconto)/i,
+      /contratto.{0,40}(email|mail|pdf).{0,60}pag/i,
     ],
   },
   {
@@ -30,7 +32,7 @@ export const PHRASE_SIGNALS: PhraseSignal[] = [
     id: 'absent_landlord',
     weight: 'high',
     patterns: [
-      /(sono|vivo|lavoro|mi trovo|abito)\s+(all'?\s?estero|fuori (dall'?\s?)?italia|in (inghilterra|francia|germania|spagna|svizzera|olanda|irlanda|belgio))/i,
+      /(sono|è|viv\w*|lavor\w*|mi trovo|si trova|abit\w*)\s+(all'?\s?estero|fuori (dall'?\s?)?italia|in (inghilterra|francia|germania|spagna|svizzera|olanda|irlanda|belgio))/i,
       /(i am|i'm|i live|i work|currently)\s+.{0,20}(abroad|out of (the )?country|outside italy)/i,
       /chiavi.{0,40}(corriere|posta|spedi|dhl|ups|airbnb)/i,
       /(keys?).{0,40}(courier|by post|mail(ed)?|ship|dhl|ups|airbnb)/i,

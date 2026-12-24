@@ -129,3 +129,13 @@ describe('every signal has an explanation in both languages', () => {
     }
   });
 });
+
+describe('real misses', () => {
+  it('S3: advance to keep the room, contract by email', () => {
+    const text = 'Sono fuori città per lavoro. Per non perdere la stanza basta un bonifico di 380€ come anticipo. Ti mando il contratto via email, firmalo e paga.';
+    expect(ids(text)).toContain('upfront_deposit');
+  });
+  it('S7: owner lives abroad, third person', () => {
+    expect(ids('Affitto trilocale in zona Brera. Il proprietario vive in Spagna, la gestione è tutta online.')).toContain('absent_landlord');
+  });
+});
