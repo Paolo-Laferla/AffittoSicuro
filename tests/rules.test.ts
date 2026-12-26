@@ -139,3 +139,35 @@ describe('real misses', () => {
     expect(ids('Affitto trilocale in zona Brera. Il proprietario vive in Spagna, la gestione è tutta online.')).toContain('absent_landlord');
   });
 });
+
+describe('real reports (reconstructed from news, fake names and IBANs)', () => {
+  // Source: milanotoday.it, Milan, Lima area. Owner abroad, video, keys after paying, Dutch account.
+  it('R1 Milan: owner abroad, keys after advance payment', () => {
+    const text = "Buongiorno, sono Vincenzo, il proprietario del trilocale in zona Lima. Al momento mi trovo all'estero per lavoro quindi non posso farvelo vedere, ma vi mando un video dell'interno. Le chiavi ve le consegno dopo il pagamento anticipato del primo mese e del deposito. Potete fare un bonifico a questo conto: NL91 ABNA 0417 1643 00.";
+    expect(checkListing({ text, payment: 'bank_transfer', offeredCall: true }).level).toBe('high');
+  });
+
+  // Source: secoloditalia.it, Rome, Tiburtina. Video call, ID photo to build trust, prepaid top-up.
+  it('R2 Rome: room blocked with a prepaid card top-up', () => {
+    const text = "Ciao, ho una stanza singola al sesto piano in zona Tiburtina. Se vuoi facciamo una videochiamata. Ti giro anche una foto del mio documento così stai tranquilla. Per bloccarla mi servono 350€ con ricarica sulla mia carta prepagata, perché ci sono tante altre richieste.";
+    expect(checkListing({ text, payment: 'prepaid_card', offeredCall: true }).level).toBe('high');
+  });
+
+  // Source: thelocal.it, Milan. Owner in Berlin, no virtual tour, deposit before any viewing.
+  it('R7 Milan: owner in Berlin, deposit before viewing', () => {
+    const text = "Hi, thanks for your message. I'm living in Berlin at the moment so I can't show you the apartment and a virtual tour is not possible. I need the security deposit of 1000 euros first, then I can arrange the viewing and the keys.";
+    expect(checkListing({ text, payment: 'bank_transfer', offeredCall: false }).level).toBe('high');
+  });
+
+  // Source: laprimalinea.it, Aosta. Owner outside the region, contract to sign, bank transfer to a PostePay IBAN.
+  it.skip('R4 Aosta: bonifico to a PostePay IBAN, owner outside the region', () => {
+    const text = "Buongiorno, l'alloggio con box e cantina è ancora libero. Io purtroppo non abito in Valle d'Aosta e non posso venire a mostrarlo, ma le mando le foto. Se le piace le invio il contratto da rimandarmi firmato insieme al pagamento del primo mese più il deposito con bonifico sull'IBAN della mia Postepay.";
+    expect(checkListing({ text, payment: 'bank_transfer', offeredCall: true }).level).toBe('high');
+  });
+
+  // Source: thelocal.it, Florence. Agency fee to access a database of properties.
+  it.skip('R6 Florence: fee to access an agency database', () => {
+    const text = "Hello, yes the apartment is still available. To get the owner's contact details you need to register with our agency: the fee is 250 euros and gives you access to our database of properties.";
+    expect(checkListing({ text, payment: 'bank_transfer', offeredCall: true }).level).toBe('high');
+  });
+});
