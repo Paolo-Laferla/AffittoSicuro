@@ -46,6 +46,10 @@ export const FINDING_TEXT: Record<string, Text> = {
     it: 'L\'annuncio viene da social o siti di annunci senza verifica degli inserzionisti.',
     en: 'The listing comes from social media or a classifieds site that does not verify advertisers.',
   },
+  access_fee: {
+    it: 'Chiede di pagare per vedere gli annunci, iscriversi o avere i contatti del proprietario. Le agenzie serie si pagano solo dopo la firma del contratto.',
+    en: "Asks for a fee to see listings, register, or get the owner's contacts. Real agencies are paid only after the contract is signed.",
+  },
   no_contract: {
     it: 'Affitto senza contratto registrato: è illegale e ti lascia senza tutele (e senza detrazione fiscale).',
     en: 'Renting without a registered contract is illegal and leaves you unprotected (and without the tax deduction).',

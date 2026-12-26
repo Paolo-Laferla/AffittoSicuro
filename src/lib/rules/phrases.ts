@@ -62,6 +62,23 @@ export const PHRASE_SIGNALS: PhraseSignal[] = [
     ],
   },
   {
+    // Text says the money goes to a prepaid card, even if the user picked "bank transfer".
+    id: 'untraceable_payment',
+    weight: 'high',
+    patterns: [
+      /(poste\s?pay|ricaric\w*|carta prepagata|prepaid card|western union|moneygram|gift ?card|bitcoin|usdt|crypto\w*)/i,
+    ],
+  },
+  {
+    // A fee just to see listings, register, or get the owner's contacts.
+    id: 'access_fee',
+    weight: 'high',
+    patterns: [
+      /(fee|quota|costo|tassa|versamento)\b.{0,80}(access|accesso|database|banca dati|lista|elenco|contatt|iscrizione|register|registration)/i,
+      /(register|iscri\w*|registrar\w*).{0,60}(fee|quota|euro|€)/i,
+    ],
+  },
+  {
     // No contract or unregistered contract. A legal risk more than a scam.
     id: 'no_contract',
     weight: 'low',
