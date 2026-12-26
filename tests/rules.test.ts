@@ -160,13 +160,13 @@ describe('real reports (reconstructed from news, fake names and IBANs)', () => {
   });
 
   // Source: laprimalinea.it, Aosta. Owner outside the region, contract to sign, bank transfer to a PostePay IBAN.
-  it.skip('R4 Aosta: bonifico to a PostePay IBAN, owner outside the region', () => {
+  it('R4 Aosta: bonifico to a PostePay IBAN, owner outside the region', () => {
     const text = "Buongiorno, l'alloggio con box e cantina è ancora libero. Io purtroppo non abito in Valle d'Aosta e non posso venire a mostrarlo, ma le mando le foto. Se le piace le invio il contratto da rimandarmi firmato insieme al pagamento del primo mese più il deposito con bonifico sull'IBAN della mia Postepay.";
     expect(checkListing({ text, payment: 'bank_transfer', offeredCall: true }).level).toBe('high');
   });
 
   // Source: thelocal.it, Florence. Agency fee to access a database of properties.
-  it.skip('R6 Florence: fee to access an agency database', () => {
+  it('R6 Florence: fee to access an agency database', () => {
     const text = "Hello, yes the apartment is still available. To get the owner's contact details you need to register with our agency: the fee is 250 euros and gives you access to our database of properties.";
     expect(checkListing({ text, payment: 'bank_transfer', offeredCall: true }).level).toBe('high');
   });
