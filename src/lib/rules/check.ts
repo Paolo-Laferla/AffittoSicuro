@@ -8,7 +8,7 @@ import type { CheckResult, Finding, ListingInput, PaymentMethod, RiskLevel, Text
 /** Payment methods that are hard or impossible to reverse. */
 const UNTRACEABLE: PaymentMethod[] = ['prepaid_card', 'money_transfer', 'crypto', 'gift_card'];
 
-/** Rent this far below the zone's minimum market value counts as suspicious. */
+/** Rent this far below the zone's minimum market value is a strong warning. */
 export const PRICE_TOLERANCE = 0.7; // 30% below the minimum
 
 /** IBAN country codes that are normal for an Italian rental. */
@@ -37,7 +37,9 @@ export function checkListing(input: ListingInput): CheckResult {
   if (input.source === 'social' || input.source === 'classifieds') add('unverified_source', 'low');
 
   // 3. Rent compared with the market.
-  if (isPriceTooLow(input)) add('price_too_low', 'high');
+  const price = priceLevel(input);
+  if (price === 'far_below') add('price_too_low', 'high');
+  else if (price === 'below') add('price_below_range', 'low');
 
   // 4. Bank account details in the text.
   for (const match of findIbans(input.text)) {
@@ -49,10 +51,22 @@ export function checkListing(input: ListingInput): CheckResult {
   return { level: overallLevel(list), findings: list };
 }
 
+/**
+ * Where the rent per m² sits against the zone's official range:
+ * 'far_below' more than 30% under the minimum, 'below' under the minimum,
+ * null when it is in range or we lack the data.
+ */
+export function priceLevel({ rentEur, sizeM2, marketRange }: ListingInput): 'far_below' | 'below' | null {
+  if (!rentEur || !sizeM2 || !marketRange) return null;
+  const perM2 = rentEur / sizeM2;
+  if (perM2 < marketRange.min * PRICE_TOLERANCE) return 'far_below';
+  if (perM2 < marketRange.min) return 'below';
+  return null;
+}
+
 /** Rent per m² more than 30% below the zone's minimum. */
-export function isPriceTooLow({ rentEur, sizeM2, marketRange }: ListingInput): boolean {
-  if (!rentEur || !sizeM2 || !marketRange) return false;
-  return rentEur / sizeM2 < marketRange.min * PRICE_TOLERANCE;
+export function isPriceTooLow(input: ListingInput): boolean {
+  return priceLevel(input) === 'far_below';
 }
 
 /**

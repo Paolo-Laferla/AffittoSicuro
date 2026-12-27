@@ -22,6 +22,10 @@ export const FINDING_TEXT: Record<string, Text> = {
     it: 'L\'affitto è molto più basso dei valori di mercato della zona. I prezzi troppo belli attirano le vittime.',
     en: 'The rent is far below market values for the area. Prices that look too good are bait.',
   },
+  price_below_range: {
+    it: 'L\'affitto è sotto i valori ufficiali minimi della zona. Può essere un buon affare, ma controlla bene prima di pagare.',
+    en: 'The rent is below the official minimum for the area. It may be a good deal, but check carefully before paying.',
+  },
   pressure: {
     it: 'Ti mette fretta ("tante persone interessate", "solo oggi"). Serve a non farti ragionare.',
     en: 'Pushes you to hurry ("many people interested", "today only"). It is meant to stop you thinking it through.',
