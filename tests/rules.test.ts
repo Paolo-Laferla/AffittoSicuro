@@ -93,6 +93,13 @@ describe('ordinary listings are low risk', () => {
     expect(isPriceTooLow({ text: '', rentEur: 800, sizeM2: 45, marketRange: { min: 16, max: 22 } })).toBe(false);
   });
 
+  it('rent a little under the minimum is a mild warning only', () => {
+    // 40 m² at 600 € = 15 €/m², under the 16 minimum but above 11.2 (70%).
+    const result = checkListing({ text: 'Bilocale centro', rentEur: 600, sizeM2: 40, marketRange: { min: 16, max: 22 } });
+    expect(result.findings.map((f) => f.id)).toEqual(['price_below_range']);
+    expect(result.level).toBe('low');
+  });
+
   it('missing price data skips the price check', () => {
     expect(isPriceTooLow({ text: '', rentEur: 100 })).toBe(false);
   });
@@ -122,7 +129,7 @@ describe('every signal has an explanation in both languages', () => {
   it('FINDING_TEXT covers all ids', async () => {
     const { FINDING_TEXT } = await import('../src/lib/i18n');
     const { PHRASE_SIGNALS } = await import('../src/lib/rules/phrases');
-    const formIds = ['untraceable_payment', 'chat_only', 'unverified_source', 'price_too_low', 'iban_foreign', 'iban_invalid'];
+    const formIds = ['untraceable_payment', 'chat_only', 'unverified_source', 'price_too_low', 'price_below_range', 'iban_foreign', 'iban_invalid'];
     for (const id of [...PHRASE_SIGNALS.map((s) => s.id), ...formIds]) {
       expect(FINDING_TEXT[id]?.it, id).toBeTruthy();
       expect(FINDING_TEXT[id]?.en, id).toBeTruthy();
