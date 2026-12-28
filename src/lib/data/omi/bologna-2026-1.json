@@ -1,0 +1,205 @@
+{
+  "city": "Bologna",
+  "source": "Agenzia Entrate - OMI",
+  "semester": "2026-1",
+  "unit": "EUR per m2 per month, gross area",
+  "note": "Residential rent range per OMI zone: min and max across 'Abitazioni civili' and 'Abitazioni di tipo economico' in normal condition. Zone D6 Fiera has no residential values; E1 Roveri-Pilastro and rural zones R1-R4 have no rent values.",
+  "zones": [
+    {
+      "code": "B1",
+      "name": "CENTRO STORICO",
+      "band": "Centrale",
+      "min": 10.5,
+      "max": 15.5
+    },
+    {
+      "code": "B7",
+      "name": "ZAMBONI - CASTELTIALTO- ALDROVANDI - SAN VITALE",
+      "band": "Centrale",
+      "min": 9.3,
+      "max": 15
+    },
+    {
+      "code": "C3",
+      "name": "IRNERIO CENTOTRECENTO MOLINE RIGHI P.ZZA OTTO AGOSTO INDIPENDENZA V.LI MASINI E PICHAT",
+      "band": "Semicentrale",
+      "min": 7,
+      "max": 13.5
+    },
+    {
+      "code": "C4",
+      "name": "CENTOTRECENTO IRNERIO P.ZZA DI PORTA SAN DONATO V.LE FILOPANTI SAN VITALE PETRONI",
+      "band": "Semicentrale",
+      "min": 8.4,
+      "max": 13.5
+    },
+    {
+      "code": "C5",
+      "name": "SAN VITALE - VIALE ERCOLANI - PIAZZA CARDUCCI - DANTE - SANTO STEFANO - GUERRAZZI - PIAZZA ALDROVANDI",
+      "band": "Semicentrale",
+      "min": 9.4,
+      "max": 16
+    },
+    {
+      "code": "C6",
+      "name": "QUARTIRE GALVANI: SANTO STEFANO - P.ZZA DI PORTA S. STEFANO - VIALI GOZZADINI E PANZACCHI - SAVENELLA TOVAGLIE - D'AZEGLIO",
+      "band": "Semicentrale",
+      "min": 12,
+      "max": 17.3
+    },
+    {
+      "code": "C7",
+      "name": "QUARTIERE GALVANI MURA DI PORTA CASTIGLIONE: D'AZEGLIO - TOVAGLIE SAVENELLA - MURA DI PORTA CASTIGLIONE",
+      "band": "Semicentrale",
+      "min": 11,
+      "max": 17
+    },
+    {
+      "code": "C8",
+      "name": "QUARTIERE MALPIGHI SARAGOZZA: SANT'ISAIA - VIALI PEPOLI ALDINI - D'AZEGLIO BARBERIA",
+      "band": "Semicentrale",
+      "min": 9.2,
+      "max": 14.2
+    },
+    {
+      "code": "C9",
+      "name": "QUARTIERE MALPIGHI: S.FELICE - GRADA - VICINI - S.ISAIA - S.FRANCESCO - MALPIGHI",
+      "band": "Semicentrale",
+      "min": 11,
+      "max": 16.1
+    },
+    {
+      "code": "C10",
+      "name": "QUARTIERE MARCONI PORTO: MILLE - GALLIERA - RIVA RENO - MARCONI",
+      "band": "Semicentrale",
+      "min": 8,
+      "max": 14.5
+    },
+    {
+      "code": "C11",
+      "name": "QUARTIERE MARCONI: S. FELICE - GRADA - VICINI - PIETRAMELLARA - INDIPENDENZA - FALEGNAMI - GALLIERA - MILLE - MARCONI",
+      "band": "Semicentrale",
+      "min": 7.2,
+      "max": 14.2
+    },
+    {
+      "code": "D2",
+      "name": "SAN VITALE",
+      "band": "Periferica",
+      "min": 8.8,
+      "max": 11.6
+    },
+    {
+      "code": "D3",
+      "name": "SAN RUFFILLO EST",
+      "band": "Periferica",
+      "min": 8.5,
+      "max": 14
+    },
+    {
+      "code": "D4",
+      "name": "MAZZINI - FOSSOLO",
+      "band": "Periferica",
+      "min": 8.5,
+      "max": 13.3
+    },
+    {
+      "code": "D5",
+      "name": "SAN DONATO",
+      "band": "Periferica",
+      "min": 8.5,
+      "max": 11.4
+    },
+    {
+      "code": "D7",
+      "name": "MATTEOTTI - P.ZZA UNITA'",
+      "band": "Periferica",
+      "min": 9.9,
+      "max": 16.5
+    },
+    {
+      "code": "D8",
+      "name": "BOLOGNINA ARCOVEGGIO",
+      "band": "Periferica",
+      "min": 8.5,
+      "max": 11
+    },
+    {
+      "code": "D9",
+      "name": "MARCO POLO- PESCAROLA",
+      "band": "Periferica",
+      "min": 9,
+      "max": 13
+    },
+    {
+      "code": "D16",
+      "name": "PEDECOLLINARE",
+      "band": "Periferica",
+      "min": 8.5,
+      "max": 15
+    },
+    {
+      "code": "D17",
+      "name": "PEDECOLLINARE E SEMICOLLINARE",
+      "band": "Periferica",
+      "min": 7.1,
+      "max": 14
+    },
+    {
+      "code": "D19",
+      "name": "STADIO FUNIVIA",
+      "band": "Periferica",
+      "min": 9.5,
+      "max": 13.8
+    },
+    {
+      "code": "D20",
+      "name": "SAFFI SANTA VIOLA BARCA",
+      "band": "Periferica",
+      "min": 9.8,
+      "max": 17
+    },
+    {
+      "code": "D21",
+      "name": "ANDREA COSTA - SARAGOZZA",
+      "band": "Periferica",
+      "min": 8,
+      "max": 12.5
+    },
+    {
+      "code": "D22",
+      "name": "CORTICELLA",
+      "band": "Periferica",
+      "min": 8.6,
+      "max": 15
+    },
+    {
+      "code": "D23",
+      "name": "V.LE FILOPANTI - MASSARENTI - ZANOLINI - STAZIONE S. VITALE",
+      "band": "Periferica",
+      "min": 9.1,
+      "max": 13.9
+    },
+    {
+      "code": "D24",
+      "name": "MURRI",
+      "band": "Periferica",
+      "min": 8.8,
+      "max": 14.2
+    },
+    {
+      "code": "D25",
+      "name": "STAZIONE - VIALE FILOPANTI - VIA DEL CHIU'",
+      "band": "Periferica",
+      "min": 7.1,
+      "max": 11.3
+    },
+    {
+      "code": "E5",
+      "name": "BORGO PANIGALE- BIRRA- CASTELDEBOLE",
+      "band": "Suburbana",
+      "min": 8.2,
+      "max": 11.9
+    }
+  ]
+}

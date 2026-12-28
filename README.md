@@ -12,7 +12,8 @@ Live site: https://paolo-laferla.github.io/AffittoSicuro/
 | Money asked before a viewing or a signed contract | High |
 | Landlord abroad, can't show the flat, keys by courier | High |
 | Untraceable payment (prepaid top-up, money transfer, crypto, gift cards) | High |
-| Rent far below the area's market value (OMI data, coming soon) | High |
+| Rent far below the area's market value (official OMI data) | High |
+| Rent below the area's official minimum | Low |
 | Pressure to decide fast | Medium |
 | ID documents asked before a viewing | Medium |
 | No phone or video call offered | Medium |
@@ -45,6 +46,7 @@ src/lib/rules/   the rules engine (pure TypeScript, no UI)
   phrases.ts     scam phrases in Italian and English: add new ones here
   check.ts       combines all signals into a verdict
   iban.ts        IBAN validation
+src/lib/omi.ts   official rent ranges per zone (data in src/lib/data/omi/)
 src/lib/i18n.ts  all text shown on the page, in Italian and English
 src/App.svelte   the page
 tests/           tests for the rules engine
@@ -57,6 +59,10 @@ tests/           tests for the rules engine
 3. Polished page, first public release
 4. AI reading of long chats with Cloudflare Workers AI (free tier)
 5. Share with students, collect feedback, tune the rules
+
+## Data
+
+Rent ranges: Agenzia Entrate, Osservatorio del Mercato Immobiliare (OMI), first half of 2026. Residential rent per m² per month, by OMI zone.
 
 ## Licence
 

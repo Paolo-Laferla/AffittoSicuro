@@ -1,0 +1,1493 @@
+{
+ "city": "Roma",
+ "source": "Agenzia Entrate - OMI",
+ "semester": "2026-1",
+ "unit": "EUR per m2 per month, gross area",
+ "note": "Residential rent range per OMI zone: lowest min and highest max across the 'Abitazioni' rows quoted for the zone (civili, economico, signorili where present). Zones with no residential rent values are left out.",
+ "zones": [
+  {
+   "code": "B1",
+   "name": "TESTACCIO (PIAZZA S.MARIA LIBERATRICE)",
+   "band": "Centrale",
+   "min": 12.3,
+   "max": 21.3
+  },
+  {
+   "code": "B2",
+   "name": "SAN SABA (PIAZZA G.L. BERNINI)",
+   "band": "Centrale",
+   "min": 14.8,
+   "max": 23.5
+  },
+  {
+   "code": "B3",
+   "name": "CELIO (VIA CLAUDIA)",
+   "band": "Centrale",
+   "min": 16,
+   "max": 26
+  },
+  {
+   "code": "B4",
+   "name": "MONTI (VIA DEI SERPENTI)",
+   "band": "Centrale",
+   "min": 18,
+   "max": 28.3
+  },
+  {
+   "code": "B12",
+   "name": "AVENTINO (RIPA-VIA DI S.SABINA)",
+   "band": "Centrale",
+   "min": 17.8,
+   "max": 28.8
+  },
+  {
+   "code": "B13",
+   "name": "SANT'ANGELO-CAMPITELLI (VIA DEL PORTICO D'OTTAVIA)",
+   "band": "Centrale",
+   "min": 17.3,
+   "max": 28.5
+  },
+  {
+   "code": "B14",
+   "name": "TRASTEVERE (VIA DELLA LUNGARA)",
+   "band": "Centrale",
+   "min": 18.3,
+   "max": 29.5
+  },
+  {
+   "code": "B15",
+   "name": "BORGO (VIA DELLA CONCILIAZIONE)",
+   "band": "Centrale",
+   "min": 15.8,
+   "max": 25.8
+  },
+  {
+   "code": "B17",
+   "name": "SALLUSTIANO-CASTRO PRETORIO (PIAZZA INDIPENDENZA)",
+   "band": "Centrale",
+   "min": 14.5,
+   "max": 24
+  },
+  {
+   "code": "B18",
+   "name": "ESQUILINO (PIAZZA VITTORIO)",
+   "band": "Centrale",
+   "min": 11.3,
+   "max": 16.3
+  },
+  {
+   "code": "B25",
+   "name": "LUDOVISI (VIA VENETO)",
+   "band": "Centrale",
+   "min": 15.8,
+   "max": 26.5
+  },
+  {
+   "code": "B29",
+   "name": "VIMINALE (VIA TORINO)",
+   "band": "Centrale",
+   "min": 16.8,
+   "max": 26
+  },
+  {
+   "code": "B31",
+   "name": "C.STORICO:TRIDENTE(CAMPO MARZIO,COLONNA,PIGNA,TREVI)",
+   "band": "Centrale",
+   "min": 20.3,
+   "max": 30.3
+  },
+  {
+   "code": "B32",
+   "name": "C.STORICO:CORSO VITTORIO(PONTE,PARIONE,REGOLA,S.EUSTACHIO)",
+   "band": "Centrale",
+   "min": 18.3,
+   "max": 28.8
+  },
+  {
+   "code": "C1",
+   "name": "PARIOLI (PIAZZA EUCLIDE)",
+   "band": "Semicentrale",
+   "min": 17.5,
+   "max": 28
+  },
+  {
+   "code": "C2",
+   "name": "SALARIO (VIA NIZZA)",
+   "band": "Semicentrale",
+   "min": 14.5,
+   "max": 22.8
+  },
+  {
+   "code": "C3",
+   "name": "PINCIANO (VIA GIOVANNI PAISIELLO)",
+   "band": "Semicentrale",
+   "min": 16.3,
+   "max": 26.8
+  },
+  {
+   "code": "C4",
+   "name": "NOMENTANO TORLONIA (PIAZZA GALENO)",
+   "band": "Semicentrale",
+   "min": 15.8,
+   "max": 25.8
+  },
+  {
+   "code": "C5",
+   "name": "SAN LORENZO (VIA DEI SABELLI)",
+   "band": "Semicentrale",
+   "min": 13,
+   "max": 20
+  },
+  {
+   "code": "C7",
+   "name": "APPIO VILLA FIORELLI (VIA TARANTO)",
+   "band": "Semicentrale",
+   "min": 11.5,
+   "max": 18.5
+  },
+  {
+   "code": "C8",
+   "name": "APPIO NOCERA UMBRA (PIAZZA S.MARIA AUSILIATRICE)",
+   "band": "Semicentrale",
+   "min": 8.8,
+   "max": 13
+  },
+  {
+   "code": "C9",
+   "name": "APPIO METRONIO (PIAZZA TUSCOLO)",
+   "band": "Semicentrale",
+   "min": 10.3,
+   "max": 19
+  },
+  {
+   "code": "C10",
+   "name": "GARBATELLA (LARGO DELLE SETTE CHIESE)",
+   "band": "Semicentrale",
+   "min": 10.5,
+   "max": 16.3
+  },
+  {
+   "code": "C11",
+   "name": "MARCONI (PIAZZA ENRICO FERMI)",
+   "band": "Semicentrale",
+   "min": 9,
+   "max": 14
+  },
+  {
+   "code": "C12",
+   "name": "MONTEVERDE VECCHIO (VIA POERIO)",
+   "band": "Semicentrale",
+   "min": 13.8,
+   "max": 24
+  },
+  {
+   "code": "C13",
+   "name": "MONTEVERDE NUOVO (VIA DI DONNA OLIMPIA)",
+   "band": "Semicentrale",
+   "min": 9,
+   "max": 14.5
+  },
+  {
+   "code": "C14",
+   "name": "AURELIO MONTE DI CRETA (PIAZZA IRNERIO)",
+   "band": "Semicentrale",
+   "min": 10.5,
+   "max": 17.8
+  },
+  {
+   "code": "C15",
+   "name": "AURELIO GREGORIO VII (VIA GREGORIO VII)",
+   "band": "Semicentrale",
+   "min": 11.5,
+   "max": 22
+  },
+  {
+   "code": "C16",
+   "name": "CAVALLEGGERI (VIA DELLE FORNACI)",
+   "band": "Semicentrale",
+   "min": 13,
+   "max": 21.3
+  },
+  {
+   "code": "C17",
+   "name": "BALDUINA GIOVENALE (VIA DELLE MEDAGLIE D'ORO)",
+   "band": "Semicentrale",
+   "min": 10.5,
+   "max": 19.3
+  },
+  {
+   "code": "C18",
+   "name": "CIPRO (VIA ANGELO EMO)",
+   "band": "Semicentrale",
+   "min": 12,
+   "max": 19
+  },
+  {
+   "code": "C19",
+   "name": "PONTE MILVIO-FARNESINA (VIA DELLA FARNESINA)",
+   "band": "Semicentrale",
+   "min": 12,
+   "max": 21.8
+  },
+  {
+   "code": "C21",
+   "name": "SALARIO AFRICANO (VIALE LIBIA)",
+   "band": "Semicentrale",
+   "min": 11.5,
+   "max": 18.5
+  },
+  {
+   "code": "C22",
+   "name": "BATTERIA NOMENTANA-LANCIANI (VIA COSTANTINO MAES)",
+   "band": "Semicentrale",
+   "min": 11.3,
+   "max": 18.3
+  },
+  {
+   "code": "C24",
+   "name": "BOLOGNA (VIA LIVORNO)",
+   "band": "Semicentrale",
+   "min": 11.3,
+   "max": 17
+  },
+  {
+   "code": "C26",
+   "name": "VILLAGGIO OLIMPICO (VIALE DE COUBERTIN)",
+   "band": "Semicentrale",
+   "min": 11.5,
+   "max": 16
+  },
+  {
+   "code": "C27",
+   "name": "PORTA PORTESE (VIA ETTORE ROLLI)",
+   "band": "Semicentrale",
+   "min": 11.3,
+   "max": 17
+  },
+  {
+   "code": "C29",
+   "name": "CASAL BERTONE-PORTONACCIO (VIA DI CASAL BERTONE)",
+   "band": "Semicentrale",
+   "min": 10.5,
+   "max": 16.5
+  },
+  {
+   "code": "C30",
+   "name": "PIGNETO (PIAZZA DEL PIGNETO)",
+   "band": "Semicentrale",
+   "min": 12.3,
+   "max": 18
+  },
+  {
+   "code": "C31",
+   "name": "MARCO POLO (VIALE MARCO POLO)",
+   "band": "Semicentrale",
+   "min": 15,
+   "max": 21.3
+  },
+  {
+   "code": "C32",
+   "name": "OSTIENSE (VIA DEL PORTO FLUVIALE)",
+   "band": "Semicentrale",
+   "min": 12.3,
+   "max": 18.5
+  },
+  {
+   "code": "C35",
+   "name": "AURELIO MADONNA DEL RIPOSO (VIA BENTIVOGLIO)",
+   "band": "Semicentrale",
+   "min": 11.3,
+   "max": 18
+  },
+  {
+   "code": "C38",
+   "name": "CASILINO MARRANELLA (VIA LABICO)",
+   "band": "Semicentrale",
+   "min": 9.5,
+   "max": 14.8
+  },
+  {
+   "code": "C40",
+   "name": "PRATI (VIA COLA DI RIENZO)",
+   "band": "Semicentrale",
+   "min": 15,
+   "max": 23.3
+  },
+  {
+   "code": "C41",
+   "name": "DELLA VITTORIA (PIAZZA MAZZINI)",
+   "band": "Semicentrale",
+   "min": 13,
+   "max": 22.3
+  },
+  {
+   "code": "C42",
+   "name": "VIGNA CLARA (VIA DI VIGNA STELLUTI)",
+   "band": "Semicentrale",
+   "min": 11,
+   "max": 19.5
+  },
+  {
+   "code": "C43",
+   "name": "TRIONFALE IGEA (VIA MARIO FANI)",
+   "band": "Semicentrale",
+   "min": 10.8,
+   "max": 18.5
+  },
+  {
+   "code": "C44",
+   "name": "CAMILLUCCIA (VIA DELLA CAMILLUCCIA)",
+   "band": "Semicentrale",
+   "min": 17.5,
+   "max": 28.3
+  },
+  {
+   "code": "C45",
+   "name": "NOCETTA (VIA DELLA NOCETTA)",
+   "band": "Semicentrale",
+   "min": 9.5,
+   "max": 13.8
+  },
+  {
+   "code": "C46",
+   "name": "SALARIO TRIESTE (CORSO TRIESTE)",
+   "band": "Semicentrale",
+   "min": 14,
+   "max": 22.3
+  },
+  {
+   "code": "C47",
+   "name": "BALDUINA BELSITO (PIAZZA MADONNA DEL CENACOLO)",
+   "band": "Semicentrale",
+   "min": 11.8,
+   "max": 20
+  },
+  {
+   "code": "C48",
+   "name": "TOR MARANCIA NAVIGATORI (VIA C.T.ODESCALCHI)",
+   "band": "Semicentrale",
+   "min": 8.8,
+   "max": 15.5
+  },
+  {
+   "code": "C49",
+   "name": "FLAMINIO (VIA G. RENI)",
+   "band": "Semicentrale",
+   "min": 15,
+   "max": 22.8
+  },
+  {
+   "code": "C50",
+   "name": "FLAMINIO PORTA DEL POPOLO (PIAZZA DELLA MARINA)",
+   "band": "Semicentrale",
+   "min": 18.3,
+   "max": 29
+  },
+  {
+   "code": "C51",
+   "name": "APPIO LATINO (VIA LATINA)",
+   "band": "Semicentrale",
+   "min": 9.3,
+   "max": 13.8
+  },
+  {
+   "code": "C52",
+   "name": "COLLINA FLEMING (VIA BEVAGNA)",
+   "band": "Semicentrale",
+   "min": 11.5,
+   "max": 18.8
+  },
+  {
+   "code": "D1",
+   "name": "PRENESTINO LABICANO (VIALE PARTENOPE,VIA TEANO)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.5
+  },
+  {
+   "code": "D2",
+   "name": "TOR PIGNATTARA (VIA DI TOR PIGNATTARA)",
+   "band": "Periferica",
+   "min": 10.3,
+   "max": 15.5
+  },
+  {
+   "code": "D5",
+   "name": "SAN PAOLO (VIA TULLIO LEVI CIVITA)",
+   "band": "Periferica",
+   "min": 10.3,
+   "max": 16.5
+  },
+  {
+   "code": "D7",
+   "name": "PORTUENSE (VIA PROSPERO COLONNA)",
+   "band": "Periferica",
+   "min": 10,
+   "max": 15.3
+  },
+  {
+   "code": "D8",
+   "name": "MAGLIANA (VIA DELL'IMPRUNETA)",
+   "band": "Periferica",
+   "min": 9.3,
+   "max": 14.3
+  },
+  {
+   "code": "D9",
+   "name": "COLLI PORTUENSI (PIAZZALE EUGENIO MORELLI)",
+   "band": "Periferica",
+   "min": 10.5,
+   "max": 16.8
+  },
+  {
+   "code": "D11",
+   "name": "MONTESACRO (VIALE ADRIATICO)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.3
+  },
+  {
+   "code": "D12",
+   "name": "VALMELAINA-TUFELLO (VIA DELLE ISOLE CURZOLANE)",
+   "band": "Periferica",
+   "min": 8,
+   "max": 12.8
+  },
+  {
+   "code": "D14",
+   "name": "CENTOCELLE (PIAZZA DEI MIRTI)",
+   "band": "Periferica",
+   "min": 9,
+   "max": 14
+  },
+  {
+   "code": "D15",
+   "name": "ARDEATINO OTTAVO COLLE (VIA DEL SERAFICO)",
+   "band": "Periferica",
+   "min": 12.5,
+   "max": 17.5
+  },
+  {
+   "code": "D16",
+   "name": "PIETRALATA TIBURTINO (VIA FILIPPO MEDA)",
+   "band": "Periferica",
+   "min": 10.5,
+   "max": 16
+  },
+  {
+   "code": "D17",
+   "name": "COLLATINO (VIA DELLA SERENISSIMA)",
+   "band": "Periferica",
+   "min": 8.5,
+   "max": 13
+  },
+  {
+   "code": "D18",
+   "name": "ALESSANDRINO (VIALE ALESSANDRINO)",
+   "band": "Periferica",
+   "min": 9,
+   "max": 14
+  },
+  {
+   "code": "D19",
+   "name": "CINECITTA' DON BOSCO (PIAZZA S.GIOVANNI BOSCO)",
+   "band": "Periferica",
+   "min": 10,
+   "max": 14.8
+  },
+  {
+   "code": "D20",
+   "name": "CINECITTA' LAMARO (VIA RAIMONDO SCINTU)",
+   "band": "Periferica",
+   "min": 8.3,
+   "max": 13.3
+  },
+  {
+   "code": "D21",
+   "name": "APPIO CLAUDIO (VIALE GIULIO AGRICOLA)",
+   "band": "Periferica",
+   "min": 8.8,
+   "max": 12.8
+  },
+  {
+   "code": "D22",
+   "name": "STATUARIO-CAPANNELLE (VIA DEL CALICE)",
+   "band": "Periferica",
+   "min": 9,
+   "max": 13.3
+  },
+  {
+   "code": "D23",
+   "name": "QUARTO MIGLIO (VIA APPIA PIGNATELLI)",
+   "band": "Periferica",
+   "min": 10.3,
+   "max": 15.3
+  },
+  {
+   "code": "D24",
+   "name": "PRIMAVALLE-TORREVECCHIA (VIA DI TORREVECCHIA)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.5
+  },
+  {
+   "code": "D26",
+   "name": "SAN BASILIO (VIA POLLENZA)",
+   "band": "Periferica",
+   "min": 8.3,
+   "max": 12.5
+  },
+  {
+   "code": "D27",
+   "name": "TALENTI (VIA UGO OJETTI)",
+   "band": "Periferica",
+   "min": 9.3,
+   "max": 14.3
+  },
+  {
+   "code": "D28",
+   "name": "GIULIANO DALMATA (VIA MATTEO BARTOLI)",
+   "band": "Periferica",
+   "min": 10.3,
+   "max": 15
+  },
+  {
+   "code": "D29",
+   "name": "EUR (VIALE EUROPA)",
+   "band": "Periferica",
+   "min": 13,
+   "max": 21.3
+  },
+  {
+   "code": "D30",
+   "name": "TOMBA DI NERONE (VIA DI GROTTAROSSA)",
+   "band": "Periferica",
+   "min": 8.8,
+   "max": 15.8
+  },
+  {
+   "code": "D31",
+   "name": "CASSIA DUE PONTI (VIA ORIOLO ROMANO)",
+   "band": "Periferica",
+   "min": 10.3,
+   "max": 17.5
+  },
+  {
+   "code": "D32",
+   "name": "FONTE MERAVIGLIOSA-ARDEATINO MILLEVOI(VIA STEFANO GRADI)",
+   "band": "Periferica",
+   "min": 10,
+   "max": 13.8
+  },
+  {
+   "code": "D34",
+   "name": "MONTAGNOLA (VIA PICO DELLA MIRANDOLA)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.3
+  },
+  {
+   "code": "D36",
+   "name": "GROTTA PERFETTA-ROMA 70 (VIALE ERMINIO SPALLA)",
+   "band": "Periferica",
+   "min": 7.8,
+   "max": 12
+  },
+  {
+   "code": "D37",
+   "name": "APPIA ANTICA (VIA DI TOR CARBONE)",
+   "band": "Periferica",
+   "min": 10.8,
+   "max": 16
+  },
+  {
+   "code": "D38",
+   "name": "TINTORETTO (VIA BALLARIN)",
+   "band": "Periferica",
+   "min": 10.8,
+   "max": 15.3
+  },
+  {
+   "code": "D45",
+   "name": "PINETA SACCHETTI (VIA MATTIA BATTISTINI)",
+   "band": "Periferica",
+   "min": 9,
+   "max": 14.3
+  },
+  {
+   "code": "D46",
+   "name": "CONCA D'ORO (VIA VAL DI LANZO)",
+   "band": "Periferica",
+   "min": 8.5,
+   "max": 14
+  },
+  {
+   "code": "D47",
+   "name": "SACCO PASTORE (VIA VAL TROMPIA)",
+   "band": "Periferica",
+   "min": 10,
+   "max": 15
+  },
+  {
+   "code": "D48",
+   "name": "PIETRALATA (VIA DI PIETRALATA)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.8
+  },
+  {
+   "code": "D49",
+   "name": "CASAL BRUCIATO (VIA C. FACCHINETTI)",
+   "band": "Periferica",
+   "min": 10,
+   "max": 15.3
+  },
+  {
+   "code": "D52",
+   "name": "CASILINO VILLA DE SANTIS (VIA ROMOLO BALZANI)",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 12.8
+  },
+  {
+   "code": "D53",
+   "name": "QUADRARO (VIA DEI QUINTILI)",
+   "band": "Periferica",
+   "min": 9.8,
+   "max": 15
+  },
+  {
+   "code": "D54",
+   "name": "ARCO DI TRAVERTINO-TOR FISCALE (VIA DEMETRIADE)",
+   "band": "Periferica",
+   "min": 10.8,
+   "max": 16
+  },
+  {
+   "code": "D57",
+   "name": "NOMENTANO KANT (VIALE KANT)",
+   "band": "Periferica",
+   "min": 7.8,
+   "max": 13
+  },
+  {
+   "code": "D58",
+   "name": "PODERE ROSA (VIA DIEGO FABBRI)",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 11.8
+  },
+  {
+   "code": "D59",
+   "name": "CASAL DEI PAZZI (VIA DI CASAL DEI PAZZI)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.5
+  },
+  {
+   "code": "D61",
+   "name": "COLLI ANIENE-VERDEROCCA (VIA GROTTA DI GREGNA)",
+   "band": "Periferica",
+   "min": 9,
+   "max": 14.5
+  },
+  {
+   "code": "D63",
+   "name": "TOR TRE TESTE (VIA DAVIDE CAMPARI)",
+   "band": "Periferica",
+   "min": 7.3,
+   "max": 12.3
+  },
+  {
+   "code": "D64",
+   "name": "TORRE SPACCATA (VIA DEI ROMANISTI)",
+   "band": "Periferica",
+   "min": 8,
+   "max": 12.8
+  },
+  {
+   "code": "D66",
+   "name": "TORRACCIA DI SAN BASILIO (VIA DONATO MENICHELLA)",
+   "band": "Periferica",
+   "min": 7,
+   "max": 12
+  },
+  {
+   "code": "D68",
+   "name": "CORTINA D'AMPEZZO (VIA CORTINA D'AMPEZZO)",
+   "band": "Periferica",
+   "min": 12.5,
+   "max": 20.8
+  },
+  {
+   "code": "D69",
+   "name": "MONTE MARIO ALTO (VIA AUGUSTO CONTI)",
+   "band": "Periferica",
+   "min": 10,
+   "max": 16
+  },
+  {
+   "code": "D71",
+   "name": "NUOVO SALARIO-PRATI FISCALI (VIA MONTE CERVIALTO)",
+   "band": "Periferica",
+   "min": 8.8,
+   "max": 14.5
+  },
+  {
+   "code": "D72",
+   "name": "CORVIALE (VIA MARINO MAZZACURATI)",
+   "band": "Periferica",
+   "min": 8.3,
+   "max": 11.5
+  },
+  {
+   "code": "D73",
+   "name": "CASETTA MATTEI (VIA DEGLI ADIMARI)",
+   "band": "Periferica",
+   "min": 7.8,
+   "max": 13.5
+  },
+  {
+   "code": "D74",
+   "name": "TRULLO (VIA MONTE DELLE CAPRE)",
+   "band": "Periferica",
+   "min": 8.3,
+   "max": 12.5
+  },
+  {
+   "code": "D75",
+   "name": "BOSCO DEGLI ARVALI (VIA DI GENEROSA)",
+   "band": "Periferica",
+   "min": 8.5,
+   "max": 14
+  },
+  {
+   "code": "D76",
+   "name": "PISANA-BRAVETTA (VIA DEI GONZAGA)",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 14.5
+  },
+  {
+   "code": "D77",
+   "name": "AURELIO VAL CANNUTA (VIA DI VAL CANNUTA)",
+   "band": "Periferica",
+   "min": 10.5,
+   "max": 16.8
+  },
+  {
+   "code": "D78",
+   "name": "FERRATELLA (VIALE CESARE PAVESE)",
+   "band": "Periferica",
+   "min": 9.8,
+   "max": 14
+  },
+  {
+   "code": "D79",
+   "name": "TORRINO SUD (VIA DEL FIUME GIALLO)",
+   "band": "Periferica",
+   "min": 9.3,
+   "max": 14.5
+  },
+  {
+   "code": "D80",
+   "name": "TORRINO NORD-CITTA' D'EUROPA (VIA DELLE COSTELLAZIONI)",
+   "band": "Periferica",
+   "min": 11.3,
+   "max": 18.5
+  },
+  {
+   "code": "D81",
+   "name": "DECIMA (VIALE CAMILLO SABATINI)",
+   "band": "Periferica",
+   "min": 8.8,
+   "max": 12.8
+  },
+  {
+   "code": "D82",
+   "name": "MOSTACCIANO (VIALE BEATA VERGINE DEL CARMELO)",
+   "band": "Periferica",
+   "min": 9,
+   "max": 14
+  },
+  {
+   "code": "E3",
+   "name": "TORRE MAURA (VIA WALTER TOBAGI)",
+   "band": "Suburbana",
+   "min": 8.3,
+   "max": 12
+  },
+  {
+   "code": "E7",
+   "name": "TORRESINA-MONTE DEL MARMO (VIA DEL PODERE DI SAN GIUSTO)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 11
+  },
+  {
+   "code": "E8",
+   "name": "MONTESPACCATO (VIA CORNELIA)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 11.3
+  },
+  {
+   "code": "E9",
+   "name": "TOR CERVARA-PONTE MAMMOLO (VIA VANNINA)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 9.5
+  },
+  {
+   "code": "E10",
+   "name": "MORENA-CASAL MORENA (VIA CASAL MORENA)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 12.3
+  },
+  {
+   "code": "E11",
+   "name": "GIARDINETTI (VIA MARCANTONIO RAIMONDI)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 11
+  },
+  {
+   "code": "E12",
+   "name": "CASALOTTI (PIAZZA ORMEA)",
+   "band": "Suburbana",
+   "min": 9,
+   "max": 13
+  },
+  {
+   "code": "E13",
+   "name": "FONTE OSTIENSE (VIALE IGNAZIO SILONE)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 10.8
+  },
+  {
+   "code": "E14",
+   "name": "TOR SAPIENZA-ZONA INDUSTRIALE VIA DELL'OMO (VIALE GIORGIO DE CHIRICO)",
+   "band": "Suburbana",
+   "min": 9,
+   "max": 13.8
+  },
+  {
+   "code": "E15",
+   "name": "TORRE ANGELA (VIA DEL TORRACCIO DI TORRENOVA)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 10.5
+  },
+  {
+   "code": "E16",
+   "name": "CASTEL GIUBILEO-BEL POGGIO (VIA CASTORANO)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 10.5
+  },
+  {
+   "code": "E17",
+   "name": "OTTAVIA PALMAROLA (VIA DELLA PALMAROLA)",
+   "band": "Suburbana",
+   "min": 7.5,
+   "max": 12
+  },
+  {
+   "code": "E18",
+   "name": "GROTTAROSSA-SAXA RUBRA (VIA CARLO EMERY)",
+   "band": "Suburbana",
+   "min": 10.5,
+   "max": 17
+  },
+  {
+   "code": "E19",
+   "name": "BORGHESIANA-FINOCCHIO (VIA DI BORGHESIANA)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 10.8
+  },
+  {
+   "code": "E21",
+   "name": "SPINACETO-TOR DE' CENCI (VIALE DEGLI EROI DI CEFALONIA)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 11.3
+  },
+  {
+   "code": "E22",
+   "name": "ACQUA VERGINE(PRATO FIORITO-COLLE PRENESTINO,MONFORTANI)",
+   "band": "Suburbana",
+   "min": 5.3,
+   "max": 9.3
+  },
+  {
+   "code": "E23",
+   "name": "SETTECAMINI CASE ROSSE (VIA DELLE CASE ROSSE)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 10.3
+  },
+  {
+   "code": "E24",
+   "name": "LA GIUSTINIANA (VIA ITALO PICCAGLI)",
+   "band": "Suburbana",
+   "min": 7.8,
+   "max": 13
+  },
+  {
+   "code": "E25",
+   "name": "PRIMA PORTA (VIA DELLA VILLA DI LIVIA)",
+   "band": "Suburbana",
+   "min": 6.5,
+   "max": 10.8
+  },
+  {
+   "code": "E26",
+   "name": "LA STORTA (VIA DELLA TORRE DI SPIZZICHINO)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 11
+  },
+  {
+   "code": "E27",
+   "name": "LABARO (VIA GEMONA DEL FRIULI)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 12
+  },
+  {
+   "code": "E28",
+   "name": "TORRE GAIA-VILLAGGIO BREDA (VIA DI GROTTE CELONI)",
+   "band": "Suburbana",
+   "min": 6.5,
+   "max": 10.5
+  },
+  {
+   "code": "E30",
+   "name": "CASAL PALOCCO (VIALE GORGIA DI LEONTINI)",
+   "band": "Suburbana",
+   "min": 9.5,
+   "max": 13
+  },
+  {
+   "code": "E31",
+   "name": "ACILIA NORD (VIA DEI MONTI DI SAN PAOLO)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 11
+  },
+  {
+   "code": "E32",
+   "name": "OSTIA ANTICA (VIA DEL CASTELLO)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 13.3
+  },
+  {
+   "code": "E33",
+   "name": "ACILIA SUD (VIA DI PRATO CORNELIO)",
+   "band": "Suburbana",
+   "min": 8.3,
+   "max": 13.3
+  },
+  {
+   "code": "E38",
+   "name": "ARDEATINA SELVOTTA-SPREGAMORE (VIA DEL FOSSO DELLA SOLFARATA)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 10.5
+  },
+  {
+   "code": "E39",
+   "name": "CASTEL DI DECIMA-CASTEL ROMANO (VIA NAZZARENO STRAMPELLI)",
+   "band": "Suburbana",
+   "min": 6.3,
+   "max": 9.8
+  },
+  {
+   "code": "E40",
+   "name": "COLLE SALARIO (VIA MONTE GIBERTO)",
+   "band": "Suburbana",
+   "min": 9.8,
+   "max": 16
+  },
+  {
+   "code": "E41",
+   "name": "FIDENE-VILLA SPADA (VIA RADICOFANI)",
+   "band": "Suburbana",
+   "min": 7.8,
+   "max": 11.5
+  },
+  {
+   "code": "E42",
+   "name": "SERPENTARA (VIALE LINA CAVALIERI)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 12.3
+  },
+  {
+   "code": "E47",
+   "name": "VIGNE NUOVE-PORTA DI ROMA (VIA DELLE VIGNE NUOVE)",
+   "band": "Suburbana",
+   "min": 9.3,
+   "max": 15.5
+  },
+  {
+   "code": "E49",
+   "name": "OSTERIA DEL CURATO-LUCREZIA ROMANA (VIA DELLE CAPANNELLE)",
+   "band": "Suburbana",
+   "min": 8.3,
+   "max": 12.8
+  },
+  {
+   "code": "E50",
+   "name": "SETTEBAGNI (VIA S.ANTONIO DA PADOVA)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 11.3
+  },
+  {
+   "code": "E51",
+   "name": "CASAL BOCCONE BUFALOTTA (VIA PAOLO MONELLI)",
+   "band": "Suburbana",
+   "min": 10.5,
+   "max": 18
+  },
+  {
+   "code": "E53",
+   "name": "PONTE DI NONA (VIA LUIGI GASTINELLI)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 11.5
+  },
+  {
+   "code": "E62",
+   "name": "TRIGORIA (VIA DI TRIGORIA)",
+   "band": "Suburbana",
+   "min": 9.3,
+   "max": 15.8
+  },
+  {
+   "code": "E64",
+   "name": "SANTA PALOMBA-PIAN SAVELLI (VIA DELLA STAZIONE DI PAVONA)",
+   "band": "Suburbana",
+   "min": 5.5,
+   "max": 8.8
+  },
+  {
+   "code": "E65",
+   "name": "FIORANELLO (VIA DI FIORANELLO)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 10.5
+  },
+  {
+   "code": "E71",
+   "name": "PIANA DEL SOLE - FIERA DI ROMA (VIA CRISTOFORO SABBADINO)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 11.3
+  },
+  {
+   "code": "E72",
+   "name": "CASTEL DI GUIDO-MALAGROTTA (VIA DI CASTEL DI GUIDO)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 10.5
+  },
+  {
+   "code": "E73",
+   "name": "MASSIMINA-CASAL LUMBROSO (VIA MASSIMILLA)",
+   "band": "Suburbana",
+   "min": 7.5,
+   "max": 13
+  },
+  {
+   "code": "E75",
+   "name": "CECCHIGNOLA-TOR PAGNOTTA (VIA DELLA CECCHIGNOLA)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 18.3
+  },
+  {
+   "code": "E77",
+   "name": "CESANO (VIA DI BACCANELLO)",
+   "band": "Suburbana",
+   "min": 6.5,
+   "max": 10.3
+  },
+  {
+   "code": "E78",
+   "name": "ISOLA FARNESE (VIA CERQUETTA)",
+   "band": "Suburbana",
+   "min": 6.3,
+   "max": 10.8
+  },
+  {
+   "code": "E79",
+   "name": "OSTERIA NUOVA-CASACCIA (VIA ANGUILLARESE)",
+   "band": "Suburbana",
+   "min": 5.3,
+   "max": 8.8
+  },
+  {
+   "code": "E81",
+   "name": "VITINIA (VIA SARSINA)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 11.3
+  },
+  {
+   "code": "E83",
+   "name": "ACILIA NUOVA-MADONNETTA (VIA BEPI ROMAGNONI)",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 12.8
+  },
+  {
+   "code": "E84",
+   "name": "AXA (VIA ARISTOFANE)",
+   "band": "Suburbana",
+   "min": 7.5,
+   "max": 11
+  },
+  {
+   "code": "E87",
+   "name": "DRAGONCELLO (VIALE A.RUSPOLI)",
+   "band": "Suburbana",
+   "min": 5.8,
+   "max": 9.5
+  },
+  {
+   "code": "E88",
+   "name": "DRAGONA (VIA DI DRAGONE)",
+   "band": "Suburbana",
+   "min": 7.8,
+   "max": 11.5
+  },
+  {
+   "code": "E89",
+   "name": "TIBERINA-MALBORGHETTO (VIA MALBORGHETTO-TIBERINA KM 7)",
+   "band": "Suburbana",
+   "min": 5.8,
+   "max": 9.5
+  },
+  {
+   "code": "E92",
+   "name": "STAGNI DI OSTIA-LONGARINA (VIA FEDERICO BAZZINI)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 10.5
+  },
+  {
+   "code": "E94",
+   "name": "INFERNETTO (VIA ERMANNO WOLF FERRARI)",
+   "band": "Suburbana",
+   "min": 8.8,
+   "max": 14.3
+  },
+  {
+   "code": "E96",
+   "name": "SANTA CORNELIA (VIA DEL FOSSO DI MONTE OLIVIERO)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 11.3
+  },
+  {
+   "code": "E97",
+   "name": "OLGIATA (LARGO DELL'OLGIATA)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 10
+  },
+  {
+   "code": "E98",
+   "name": "MURATELLA (VIALE GAETANO ARTURO CROCCO)",
+   "band": "Suburbana",
+   "min": 9.3,
+   "max": 13.8
+  },
+  {
+   "code": "E101",
+   "name": "CASAL MONASTERO (VIA BELMONTE IN SABINA)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 11
+  },
+  {
+   "code": "E105",
+   "name": "BOCCEA QUARTACCIO (VIA ANDERSEN)",
+   "band": "Suburbana",
+   "min": 8.5,
+   "max": 14
+  },
+  {
+   "code": "E113",
+   "name": "CASALOTTI SELVA CANDIDA (VIA DI SELVA NERA)",
+   "band": "Suburbana",
+   "min": 8.5,
+   "max": 13.8
+  },
+  {
+   "code": "E114",
+   "name": "OTTAVIA LUCCHINA (VIA DELLA LUCCHINA)",
+   "band": "Suburbana",
+   "min": 8.8,
+   "max": 13.8
+  },
+  {
+   "code": "E115",
+   "name": "SETTECAMINI (VIA RUBELLIA)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 11.3
+  },
+  {
+   "code": "E123",
+   "name": "LA CINQUINA-BUFALOTTA (VIA FEO BELCARI)",
+   "band": "Suburbana",
+   "min": 7.8,
+   "max": 13.3
+  },
+  {
+   "code": "E125",
+   "name": "CASALOTTI PANTAN MONASTERO (VIA DI CASAL SELCE)",
+   "band": "Suburbana",
+   "min": 7.8,
+   "max": 13
+  },
+  {
+   "code": "E127",
+   "name": "CASILINO DUE TORRI-VILLAVERDE (VIA DEGAS)",
+   "band": "Suburbana",
+   "min": 5.8,
+   "max": 9
+  },
+  {
+   "code": "E128",
+   "name": "VERMICINO (VIA DEL CASALE ANTONIONI)",
+   "band": "Suburbana",
+   "min": 7,
+   "max": 12
+  },
+  {
+   "code": "E132",
+   "name": "LA RUSTICA (VIA ACHILLE VERTUNNI)",
+   "band": "Suburbana",
+   "min": 7.5,
+   "max": 11.5
+  },
+  {
+   "code": "E138",
+   "name": "TOR BELLA MONACA PEEP (VIA DELL'ARCHEOLOGIA)",
+   "band": "Suburbana",
+   "min": 5.5,
+   "max": 9.5
+  },
+  {
+   "code": "E139",
+   "name": "TOR BELLA MONACA-VALLE FIORITA-DUE LEONI (VIA ACQUARONI)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 9.8
+  },
+  {
+   "code": "E140",
+   "name": "TORRENOVA (VIA DELLA TENUTA DI TORRENOVA)",
+   "band": "Suburbana",
+   "min": 7.5,
+   "max": 11
+  },
+  {
+   "code": "E141",
+   "name": "CINECITTA' EST (VIALE ANTONIO CIAMARRA)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 10.3
+  },
+  {
+   "code": "E143",
+   "name": "TOR VERGATA UNIVERSITA'-PASSO LOMBARDO (VIA DI PASSO LOMBARDO)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 11.8
+  },
+  {
+   "code": "E144",
+   "name": "ROMANINA (VIA SCIMONELLI)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 11.3
+  },
+  {
+   "code": "E145",
+   "name": "ANAGNINA VALLE MARCIANA-FOSSO SANT'ANDREA (VIA DEL FOSSO DI SANT'ANDREA",
+   "band": "Suburbana",
+   "min": 8.8,
+   "max": 14.3
+  },
+  {
+   "code": "E146",
+   "name": "MORENA GASPERINA (VIA CROPANI)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 12.8
+  },
+  {
+   "code": "E147",
+   "name": "GREGNA SANT'ANDREA (VIA PIETRO CROSTAROSA)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 11
+  },
+  {
+   "code": "E156",
+   "name": "PISANA-PONTE GALERIA (VIA ETTORE SCANDALE,VIA USINI)",
+   "band": "Suburbana",
+   "min": 6.8,
+   "max": 10.5
+  },
+  {
+   "code": "E157",
+   "name": "CASTEL DI LEVA (VIA DI TOR CHIESACCIA)",
+   "band": "Suburbana",
+   "min": 8.5,
+   "max": 13
+  },
+  {
+   "code": "E158",
+   "name": "DIVINO AMORE-FALCOGNANA (VIA DEI CASALI DI PORTA MEDAGLIA)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 9.5
+  },
+  {
+   "code": "E159",
+   "name": "LA STORTA CASALE SAN NICOLA (VIA G.B.PARAVIA)",
+   "band": "Suburbana",
+   "min": 6.5,
+   "max": 9
+  },
+  {
+   "code": "E160",
+   "name": "TRAGLIATELLA (VIA PIOSSASCO)",
+   "band": "Suburbana",
+   "min": 4,
+   "max": 7.8
+  },
+  {
+   "code": "E162",
+   "name": "VALLE MURICANA-MONTE PIETRA PERTUSA (VIA DI VALLE MURICANA)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 11.8
+  },
+  {
+   "code": "E165",
+   "name": "LUNGHEZZA-CASTELVERDE-FOSSO SAN GIULIANO (VIA DEL FOSSO DELL'OSA)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 9.3
+  },
+  {
+   "code": "E166",
+   "name": "CORCOLLE-SAN VITTORINO (VIA SANT'ELPIDIO AL MARE)",
+   "band": "Suburbana",
+   "min": 5.5,
+   "max": 8.8
+  },
+  {
+   "code": "E168",
+   "name": "PRENESTINO COLLE DEL SOLE-LAGO REGILLO (VIA OLLOLAI)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 9.5
+  },
+  {
+   "code": "E170",
+   "name": "COLLE MATTIA-FONTANA CANDIDA (VIA DEL CASALE CIMINELLI)",
+   "band": "Suburbana",
+   "min": 5.8,
+   "max": 9.5
+  },
+  {
+   "code": "E171",
+   "name": "CASALOTTI VALLE SANTA (VIA VENDRAMINI)",
+   "band": "Suburbana",
+   "min": 5.8,
+   "max": 10
+  },
+  {
+   "code": "E179",
+   "name": "ROMANINA TOR VERGATA (VIA BERNARDINO ALIMENA)",
+   "band": "Suburbana",
+   "min": 7.3,
+   "max": 10
+  },
+  {
+   "code": "E181",
+   "name": "PARCO DI VEIO PRATO DELLA CORTE (VIA FORMELLESE)",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 10.3
+  },
+  {
+   "code": "E184",
+   "name": "MEZZOCAMMINO (VIA DI MEZZOCAMMINO)",
+   "band": "Suburbana",
+   "min": 10.3,
+   "max": 15.3
+  },
+  {
+   "code": "E185",
+   "name": "FONTE LAURENTINA (VIA EDOARDO AMALDI)",
+   "band": "Suburbana",
+   "min": 12.8,
+   "max": 16.3
+  },
+  {
+   "code": "E186",
+   "name": "OSTIA LEVANTE",
+   "band": "Suburbana",
+   "min": 8.5,
+   "max": 13.5
+  },
+  {
+   "code": "E187",
+   "name": "OSTIA PONENTE",
+   "band": "Suburbana",
+   "min": 8,
+   "max": 12
+  },
+  {
+   "code": "E188",
+   "name": "VALLERANO ( VIA DI VALLERANO) - PAPILLO ( VIA ALBERTO MORAVIA)",
+   "band": "Suburbana",
+   "min": 11.3,
+   "max": 15
+  },
+  {
+   "code": "R7",
+   "name": "RISERVA DELLA MARCIGLIANA (VIA DI SANTA COLOMBA)",
+   "band": "Extraurbana",
+   "min": 6,
+   "max": 8.5
+  },
+  {
+   "code": "R9",
+   "name": "AGRO ROMANO OVEST (VIA SANTA MARIA DI GALERIA)",
+   "band": "Extraurbana",
+   "min": 5.8,
+   "max": 8.3
+  },
+  {
+   "code": "R40",
+   "name": "SANTA MARIA DI GALERIA (VIA DI SANTA MARIA DI GALERIA)",
+   "band": "Extraurbana",
+   "min": 5,
+   "max": 7.3
+  }
+ ]
+}

@@ -178,3 +178,23 @@ describe('real reports (reconstructed from news, fake names and IBANs)', () => {
     expect(checkListing({ text, payment: 'bank_transfer', offeredCall: true }).level).toBe('high');
   });
 });
+describe('OMI rent data', () => {
+  it('has zones for Bologna, Milano and Roma', async () => {
+    const { CITIES } = await import('../src/lib/omi');
+    expect(CITIES.map((c) => [c.city, c.zones.length])).toEqual([['Bologna', 28], ['Milano', 42], ['Roma', 212]]);
+  });
+
+  it('every zone has a sensible range', async () => {
+    const { CITIES } = await import('../src/lib/omi');
+    for (const zone of CITIES.flatMap((c) => c.zones)) {
+      expect(zone.min, zone.code).toBeGreaterThan(0);
+      expect(zone.max, zone.code).toBeGreaterThanOrEqual(zone.min);
+    }
+  });
+
+  it('finds the range for a zone', async () => {
+    const { marketRangeFor } = await import('../src/lib/omi');
+    expect(marketRangeFor('Bologna', 'B1')).toEqual({ min: 10.5, max: 15.5 });
+    expect(marketRangeFor('Bologna', 'XX')).toBeUndefined();
+  });
+});
