@@ -1,0 +1,303 @@
+{
+ "city": "Milano",
+ "source": "Agenzia Entrate - OMI",
+ "semester": "2026-1",
+ "unit": "EUR per m2 per month, gross area",
+ "note": "Residential rent range per OMI zone: lowest min and highest max across the 'Abitazioni' rows quoted for the zone (civili, economico, signorili where present). Zones with no residential rent values are left out.",
+ "zones": [
+  {
+   "code": "B12",
+   "name": "CENTRO STORICO -DUOMO, SANBABILA, MONTENAPOLEONE, MISSORI, CAIROLI",
+   "band": "Centrale",
+   "min": 26,
+   "max": 60
+  },
+  {
+   "code": "B13",
+   "name": "CENTRO STORICO -UNIVERSITA STATALE, SAN LORENZO",
+   "band": "Centrale",
+   "min": 20,
+   "max": 42
+  },
+  {
+   "code": "B15",
+   "name": "CENTRO STORICO - BRERA",
+   "band": "Centrale",
+   "min": 27,
+   "max": 53
+  },
+  {
+   "code": "B16",
+   "name": "CENTRO STORICO -SANT'AMBROGIO, CADORNA, VIA DANTE",
+   "band": "Centrale",
+   "min": 21.5,
+   "max": 48
+  },
+  {
+   "code": "B17",
+   "name": "PARCO SEMPIONE, ARCO DELLA PACE, CORSO MAGENTA",
+   "band": "Centrale",
+   "min": 18,
+   "max": 37
+  },
+  {
+   "code": "B18",
+   "name": "TURATI, MOSCOVA, CORSO VENEZIA",
+   "band": "Centrale",
+   "min": 20,
+   "max": 42
+  },
+  {
+   "code": "B19",
+   "name": "VENEZIA, PORTA VITTORIA, PORTA ROMANA",
+   "band": "Centrale",
+   "min": 20,
+   "max": 44
+  },
+  {
+   "code": "B20",
+   "name": "PORTA VIGENTINA, PORTA ROMANA",
+   "band": "Centrale",
+   "min": 17,
+   "max": 32
+  },
+  {
+   "code": "B21",
+   "name": "PORTA TICINESE, PORTA GENOVA, VIA SAN VITTORE",
+   "band": "Centrale",
+   "min": 16,
+   "max": 29
+  },
+  {
+   "code": "C12",
+   "name": "PISANI, BUENOS AIRES, REGINA GIOVANNA",
+   "band": "Semicentrale",
+   "min": 17.5,
+   "max": 35
+  },
+  {
+   "code": "C13",
+   "name": "CITY LIFE",
+   "band": "Semicentrale",
+   "min": 28,
+   "max": 50
+  },
+  {
+   "code": "C14",
+   "name": "PORTA NUOVA",
+   "band": "Semicentrale",
+   "min": 17.5,
+   "max": 60
+  },
+  {
+   "code": "C15",
+   "name": "STAZIONE CENTRALE VIALE STELVIO",
+   "band": "Semicentrale",
+   "min": 13.5,
+   "max": 27
+  },
+  {
+   "code": "C16",
+   "name": "CENISIO, FARINI, SARPI",
+   "band": "Semicentrale",
+   "min": 14.5,
+   "max": 31
+  },
+  {
+   "code": "C17",
+   "name": "SEMPIONE, PAGANO, WASHINGTON",
+   "band": "Semicentrale",
+   "min": 16,
+   "max": 34
+  },
+  {
+   "code": "C18",
+   "name": "SOLARI, P.TA GENOVA, ASCANIO SFORZA",
+   "band": "Semicentrale",
+   "min": 14.5,
+   "max": 29
+  },
+  {
+   "code": "C19",
+   "name": "TABACCHI, SARFATTI, CREMA",
+   "band": "Semicentrale",
+   "min": 14.5,
+   "max": 31.5
+  },
+  {
+   "code": "C20",
+   "name": "LIBIA, ,XXII MARZO, INDIPENDENZA",
+   "band": "Semicentrale",
+   "min": 12.5,
+   "max": 31.5
+  },
+  {
+   "code": "D10",
+   "name": "PARCO LAMBRO, FELTRE, UDINE",
+   "band": "Periferica",
+   "min": 9,
+   "max": 21
+  },
+  {
+   "code": "D12",
+   "name": "PIOLA, ARGONNE, CORSICA",
+   "band": "Periferica",
+   "min": 8.2,
+   "max": 26
+  },
+  {
+   "code": "D13",
+   "name": "LAMBRATE, RUBATTINO, ROMBON",
+   "band": "Periferica",
+   "min": 8,
+   "max": 21
+  },
+  {
+   "code": "D16",
+   "name": "TITO LIVIO, TERTULLIANO, LONGANESI, ORTOMERCATO",
+   "band": "Periferica",
+   "min": 9,
+   "max": 22
+  },
+  {
+   "code": "D18",
+   "name": "MAROCCHETTI, VIGENTINO, CHIESA ROSSA",
+   "band": "Periferica",
+   "min": 9,
+   "max": 21.5
+  },
+  {
+   "code": "D20",
+   "name": "ORTLES, SPADOLINI, BAZZI",
+   "band": "Periferica",
+   "min": 10,
+   "max": 22
+  },
+  {
+   "code": "D21",
+   "name": "BARONA, FAMAGOSTA, FAENZA",
+   "band": "Periferica",
+   "min": 8,
+   "max": 21
+  },
+  {
+   "code": "D24",
+   "name": "SEGESTA, ARETUSA, VESPRI SICILIANI",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 22
+  },
+  {
+   "code": "D25",
+   "name": "LORENTEGGIO, INGANNI, BISCEGLIE, SAN CARLO B.",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 20
+  },
+  {
+   "code": "D28",
+   "name": "IPPODROMO, CAPRILLI, MONTE STELLA",
+   "band": "Periferica",
+   "min": 9.5,
+   "max": 19
+  },
+  {
+   "code": "D31",
+   "name": "BOVISA, BAUSAN, IMBONATI",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 21.5
+  },
+  {
+   "code": "D32",
+   "name": "BOVISASCA, AFFORI, P. ROSSI , COMASINA",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 18
+  },
+  {
+   "code": "D33",
+   "name": "NIGUARDA, BIGNAMI, PARCO NORD",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 19
+  },
+  {
+   "code": "D34",
+   "name": "SARCA, BICOCCA",
+   "band": "Periferica",
+   "min": 8,
+   "max": 19
+  },
+  {
+   "code": "D35",
+   "name": "MONZA, CRESCENZAGO, GORLA, QUARTIERE ADRIANO",
+   "band": "Periferica",
+   "min": 7,
+   "max": 20
+  },
+  {
+   "code": "D36",
+   "name": "MAGGIOLINA, PARCO TROTTER, LEONCAVALLO",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 23
+  },
+  {
+   "code": "D37",
+   "name": "FORLANINI, MECENATE, PONTE LAMBRO",
+   "band": "Periferica",
+   "min": 7,
+   "max": 19
+  },
+  {
+   "code": "D38",
+   "name": "SANTA GIULIA, ROGOREDO",
+   "band": "Periferica",
+   "min": 8,
+   "max": 19
+  },
+  {
+   "code": "D39",
+   "name": "CASCINA MERLATA, EXPO",
+   "band": "Periferica",
+   "min": 14,
+   "max": 21
+  },
+  {
+   "code": "D40",
+   "name": "MUSOCCO, CERTOSA",
+   "band": "Periferica",
+   "min": 7.5,
+   "max": 22
+  },
+  {
+   "code": "E5",
+   "name": "BAGGIO, Q. ROMANO, MUGGIANO",
+   "band": "Suburbana",
+   "min": 6.5,
+   "max": 15.5
+  },
+  {
+   "code": "E6",
+   "name": "GALLARATESE, LAMPUGNANO, P. TRENNO, BONOLA",
+   "band": "Suburbana",
+   "min": 6.5,
+   "max": 17
+  },
+  {
+   "code": "E7",
+   "name": "MISSAGLIA, GRATOSOGLIO",
+   "band": "Suburbana",
+   "min": 5,
+   "max": 14
+  },
+  {
+   "code": "E8",
+   "name": "QUARTO OGGIARO, SACCO",
+   "band": "Suburbana",
+   "min": 6,
+   "max": 15
+  }
+ ]
+}
