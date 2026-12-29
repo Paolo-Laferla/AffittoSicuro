@@ -2,7 +2,7 @@
   import { checkListing } from "./lib/rules/check";
   import type { CheckResult, PaymentMethod } from "./lib/rules/types";
   import { FINDING_TEXT, PAYMENT_OPTIONS, UI, type Lang } from "./lib/i18n";
-  import { CITIES } from "./lib/omi";
+  import { CITIES, marketRangeFor } from "./lib/omi";
 
   let lang: Lang = $state(navigator.language.startsWith("it") ? "it" : "en");
   let text = $state("");
@@ -18,7 +18,15 @@
 
   function runCheck(event: SubmitEvent) {
     event.preventDefault();
-    result = checkListing({ text, payment, paymentBeforeVisit, offeredCall });
+    result = checkListing({
+      text,
+      payment,
+      paymentBeforeVisit,
+      offeredCall,
+      rentEur,
+      sizeM2,
+      marketRange: marketRangeFor(city, zone),
+    });
   }
 
   const t = (key: string) => UI[key][lang];
@@ -87,7 +95,9 @@
 
   {#if result}
     <section class="result {result.level}" aria-live="polite">
-      <h2>{t(result.level)}</h2>
+      <h2>
+        {t(result.level === "low" && result.findings.length > 0 ? "lowWithNotes" : result.level)}
+      </h2>
       <ul>
         {#each result.findings as finding}
           <li>
