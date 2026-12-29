@@ -78,6 +78,10 @@ export const UI: Record<string, Text> = {
     it: 'Nessun segnale trovato. Non vuol dire che sia sicuro: segui comunque i passi qui sotto.',
     en: 'No warning signs found. That does not mean it is safe: still follow the steps below.',
   },
+  lowWithNotes: {
+    it: 'Nessun segnale grave, solo qualche dettaglio da verificare. Segui comunque i passi qui sotto.',
+    en: 'No serious warning signs, only a detail to check. Still follow the steps below.',
+  },
   nextSteps: { it: 'Prima di pagare', en: 'Before you pay' },
   step1: { it: 'Visita la casa di persona, o almeno in videochiamata dal vivo.', en: 'Visit in person, or at least on a live video call.' },
   step2: { it: 'Paga solo alla firma di un contratto, con bonifico tracciabile.', en: 'Pay only when signing a contract, by traceable bank transfer.' },

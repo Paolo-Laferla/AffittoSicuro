@@ -198,3 +198,28 @@ describe('OMI rent data', () => {
     expect(marketRangeFor('Bologna', 'XX')).toBeUndefined();
   });
 });
+
+describe('price check with real zone data', () => {
+  // Bologna B1 Centro storico: official minimum 10.5 €/m², 70% of it is 7.35.
+  const bilocale = async (rentEur: number) => {
+    const { marketRangeFor } = await import('../src/lib/omi');
+    return checkListing({ text: 'Bilocale', rentEur, sizeM2: 60, marketRange: marketRangeFor('Bologna', 'B1') });
+  };
+
+  it('60 m² in central Bologna for 350 € is a strong warning', async () => {
+    const result = await bilocale(350); // 5.83 €/m²
+    expect(result.findings.map((f) => f.id)).toContain('price_too_low');
+    expect(result.level).toBe('high');
+  });
+
+  it('550 € is only a mild warning', async () => {
+    const result = await bilocale(550); // 9.17 €/m²
+    expect(result.findings.map((f) => f.id)).toEqual(['price_below_range']);
+    expect(result.level).toBe('low');
+  });
+
+  it('900 € raises no price warning', async () => {
+    const result = await bilocale(900); // 15 €/m²
+    expect(result.findings).toEqual([]);
+  });
+});
