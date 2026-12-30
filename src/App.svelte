@@ -9,6 +9,7 @@
   let payment: PaymentMethod = $state("unknown");
   let paymentBeforeVisit = $state(false);
   let offeredCall = $state(true);
+  let isRoom = $state(false);
   let city = $state("");
   let zone = $state("");
   let rentEur: number | undefined = $state();
@@ -23,6 +24,7 @@
       payment,
       paymentBeforeVisit,
       offeredCall,
+      isRoom,
       rentEur,
       sizeM2,
       marketRange: marketRangeFor(city, zone),
@@ -65,6 +67,10 @@
         </select>
       </label>
     {/if}
+    <label class="inline">
+      <input type="checkbox" bind:checked={isRoom} />
+      {t("roomLabel")}
+    </label>
     <label>
       {t("rentLabel")} <input type="number" min="1" bind:value={rentEur} />
     </label>

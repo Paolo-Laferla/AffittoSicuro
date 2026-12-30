@@ -54,10 +54,11 @@ export function checkListing(input: ListingInput): CheckResult {
 /**
  * Where the rent per m² sits against the zone's official range:
  * 'far_below' more than 30% under the minimum, 'below' under the minimum,
- * null when it is in range or we lack the data.
+ * null when it is in range, we lack the data, or it is a single room
+ * (official values are for whole flats).
  */
-export function priceLevel({ rentEur, sizeM2, marketRange }: ListingInput): 'far_below' | 'below' | null {
-  if (!rentEur || !sizeM2 || !marketRange) return null;
+export function priceLevel({ rentEur, sizeM2, marketRange, isRoom }: ListingInput): 'far_below' | 'below' | null {
+  if (isRoom || !rentEur || !sizeM2 || !marketRange) return null;
   const perM2 = rentEur / sizeM2;
   if (perM2 < marketRange.min * PRICE_TOLERANCE) return 'far_below';
   if (perM2 < marketRange.min) return 'below';

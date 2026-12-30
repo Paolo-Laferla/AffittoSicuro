@@ -218,6 +218,12 @@ describe('price check with real zone data', () => {
     expect(result.level).toBe('low');
   });
 
+  it('a room is never compared with whole-flat prices', async () => {
+    const { marketRangeFor } = await import('../src/lib/omi');
+    const result = checkListing({ text: 'Stanza singola', rentEur: 350, sizeM2: 60, isRoom: true, marketRange: marketRangeFor('Bologna', 'B1') });
+    expect(result.findings).toEqual([]);
+  });
+
   it('900 € raises no price warning', async () => {
     const result = await bilocale(900); // 15 €/m²
     expect(result.findings).toEqual([]);

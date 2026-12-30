@@ -95,6 +95,7 @@ export const UI: Record<string, Text> = {
     it: 'Il testo non viene salvato né inviato: il controllo avviene nel tuo browser.',
     en: 'Your text is not saved or sent anywhere: the check runs in your browser.',
   },
+  roomLabel: { it: 'Affitto una stanza, non l\'intero appartamento', en: 'I am renting a room, not the whole flat' },
   cityLabel: { it: 'Città', en: 'City' },
   noCity: { it: 'Altra città / non so', en: 'Other city / not sure' },
   zoneLabel: { it: 'Zona (come da annuncio)', en: 'Area (as in the listing)' },
