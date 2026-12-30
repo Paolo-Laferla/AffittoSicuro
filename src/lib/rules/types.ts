@@ -31,6 +31,8 @@ export interface ListingInput {
   rentEur?: number;
   /** Size of the room or flat in square metres. */
   sizeM2?: number;
+  /** True when renting a single room, not a whole flat. */
+  isRoom?: boolean;
   /** Market rent range for the zone, in EUR per m² per month (from OMI data). */
   marketRange?: { min: number; max: number };
   source?: ListingSource;
