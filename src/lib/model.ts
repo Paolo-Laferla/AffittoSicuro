@@ -5,7 +5,7 @@ import ortWasm from '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threa
 import ortMjs from '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.asyncify.mjs?url';
 
 /** Hugging Face repo with the exported model (see ml/export_onnx.py). Empty = feature hidden. */
-export const MODEL_ID = '';
+export const MODEL_ID = 'paololl/affittosicuro-scam-classifier';
 
 type Classifier = (text: string, options: { top_k: null }) => Promise<{ label: string; score: number }[]>;
 
