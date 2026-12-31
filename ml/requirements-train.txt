@@ -1,3 +1,6 @@
 torch
 transformers>=4.46
 scikit-learn>=1.5
+onnx
+onnxruntime
+huggingface_hub
