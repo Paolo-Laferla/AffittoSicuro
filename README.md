@@ -86,7 +86,7 @@ ml/export_onnx.py             exports it to an 8-bit ONNX model for the browser
 !python ml/train_transformer.py --test /content/test-real.jsonl --out /content/scam-classifier
 ```
 
-4. Export to an 8-bit ONNX file and upload it to the Hugging Face Hub (needs a free account and a token with write access):
+4. Export to an 8-bit ONNX file and upload it to the Hugging Face Hub (needs a free account; `notebook_login()` signs you in):
 
 ```
 !pip install -q onnx onnxruntime
