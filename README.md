@@ -70,6 +70,19 @@ data/synthetic-batch1.jsonl   300 generated chat messages (ml/generate_batch1.py
 data/synthetic-batch2.jsonl   300 generated listing ads and very short chats (ml/generate_batch2.py)
 ml/baseline.py                TF-IDF + logistic regression, scored against the rules
 ml/rules_predict.ts           runs the rules engine over a JSONL file
+ml/train_transformer.py       fine-tunes a multilingual transformer (train / validation / test)
+```
+
+### Training the transformer on Kaggle (free GPU)
+
+1. New notebook on kaggle.com; in the side panel set Accelerator to GPU and turn Internet on.
+2. Upload `test-real.jsonl` with Add Input → Upload as a private dataset.
+3. Run:
+
+```
+!git clone https://github.com/Paolo-Laferla/AffittoSicuro.git
+%cd AffittoSicuro
+!python ml/train_transformer.py --test /kaggle/input/<your-dataset>/test-real.jsonl --out /kaggle/working/scam-classifier
 ```
 
 The test set of real messages is kept out of the repo (`data/private/`), because listing texts belong to their authors.
