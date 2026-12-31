@@ -1,7 +1,7 @@
 """Baseline scam classifier: TF-IDF features + logistic regression.
 
 Trains on data/seed.jsonl (minus the real news cases, which are test data)
-and data/synthetic-batch1.jsonl, then scores the model and the rules engine
+and every data/synthetic-batch*.jsonl, then scores the model and the rules engine
 on a held-out test set of real messages.
 
 Usage: python ml/baseline.py [path/to/test.jsonl]
@@ -19,20 +19,26 @@ ROOT = Path(__file__).resolve().parent.parent
 TEST = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'data/private/test-real.jsonl'
 
 
+# Common Italian and English words that say nothing about scams.
+STOP = ('di a da in con su per tra fra il lo la i gli le un uno una e ed o che non è sono del della dei delle al alla ai '
+        'nel nella si ci mi ti vi l un\' all dell the a an and or of to in on for is are it this that with').split()
+
+
 def load(path):
     return [json.loads(line) for line in open(path, encoding='utf-8') if line.strip()]
 
 
 train = [r for r in load(ROOT / 'data/seed.jsonl') if r['origin'] != 'reconstructed_from_news']
-train += load(ROOT / 'data/synthetic-batch1.jsonl')
+for batch in sorted((ROOT / 'data').glob('synthetic-batch*.jsonl')):
+    train += load(batch)
 test = load(TEST)
 X_train, y_train = [r['text'] for r in train], [r['label'] == 'scam' for r in train]
 X_test, y_test = [r['text'] for r in test], [r['label'] == 'scam' for r in test]
 
 model = make_pipeline(
     make_union(
-        TfidfVectorizer(lowercase=True, ngram_range=(1, 2), min_df=2),               # words and word pairs
-        TfidfVectorizer(lowercase=True, analyzer='char_wb', ngram_range=(3, 5), min_df=2),  # word pieces: catch "vive"/"vivo"
+        TfidfVectorizer(lowercase=True, ngram_range=(1, 2), min_df=2, sublinear_tf=True, stop_words=STOP),  # words and word pairs
+        TfidfVectorizer(lowercase=True, analyzer='char_wb', ngram_range=(4, 5), min_df=2, sublinear_tf=True),  # word pieces: catch "vive"/"vivo"
     ),
     LogisticRegression(max_iter=2000, class_weight='balanced'),
 )
