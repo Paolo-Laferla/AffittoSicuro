@@ -66,7 +66,8 @@ A text classifier that learns scam patterns from examples, to sit alongside the 
 
 ```
 data/seed.jsonl               hand-written examples
-data/synthetic-batch1.jsonl   300 generated examples (ml/generate_batch1.py)
+data/synthetic-batch1.jsonl   300 generated chat messages (ml/generate_batch1.py)
+data/synthetic-batch2.jsonl   300 generated listing ads and very short chats (ml/generate_batch2.py)
 ml/baseline.py                TF-IDF + logistic regression, scored against the rules
 ml/rules_predict.ts           runs the rules engine over a JSONL file
 ```
