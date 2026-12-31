@@ -100,6 +100,18 @@ export const UI: Record<string, Text> = {
   noCity: { it: 'Altra città / non so', en: 'Other city / not sure' },
   zoneLabel: { it: 'Zona (come da annuncio)', en: 'Area (as in the listing)' },
   sizeLabel: { it: 'Superficie (m²)', en: 'Size (m²)' },
+  aiTitle: { it: 'Secondo parere: modello AI (sperimentale)', en: 'Second opinion: AI model (experimental)' },
+  aiIntro: {
+    it: 'Un modello addestrato su messaggi di truffa e annunci veri legge il testo. Gira nel tuo browser: la prima volta scarica circa 135 MB.',
+    en: 'A model trained on scam messages and genuine ads reads the text. It runs in your browser: the first time it downloads about 135 MB.',
+  },
+  aiButton: { it: 'Chiedi al modello', en: 'Ask the model' },
+  aiLoading: { it: 'Scarico il modello…', en: 'Downloading the model…' },
+  aiResult: {
+    it: 'di probabilità che sia una truffa, secondo il modello. È un modello sperimentale: conta di più l\'elenco dei segnali qui sopra.',
+    en: 'chance that this is a scam, according to the model. It is experimental: the list of signs above matters more.',
+  },
+  aiError: { it: 'Non sono riuscito a caricare il modello. Riprova più tardi.', en: 'Could not load the model. Try again later.' },
 };
 
 export const PAYMENT_OPTIONS: { value: string; label: Text }[] = [

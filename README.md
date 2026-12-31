@@ -71,19 +71,31 @@ data/synthetic-batch2.jsonl   300 generated listing ads and very short chats (ml
 ml/baseline.py                TF-IDF + logistic regression, scored against the rules
 ml/rules_predict.ts           runs the rules engine over a JSONL file
 ml/train_transformer.py       fine-tunes a multilingual transformer (train / validation / test)
+ml/export_onnx.py             exports it to an 8-bit ONNX model for the browser
 ```
 
-### Training the transformer on Kaggle (free GPU)
+### Training the transformer and putting it on the site (Google Colab, free GPU)
 
-1. New notebook on kaggle.com; in the side panel set Accelerator to GPU and turn Internet on.
-2. Upload `test-real.jsonl` with Add Input → Upload as a private dataset.
-3. Run:
+1. New notebook on colab.research.google.com; Runtime → Change runtime type → T4 GPU.
+2. Upload `test-real.jsonl` with the folder icon (it lands in `/content/`).
+3. Train:
 
 ```
 !git clone https://github.com/Paolo-Laferla/AffittoSicuro.git
 %cd AffittoSicuro
-!python ml/train_transformer.py --test /kaggle/input/<your-dataset>/test-real.jsonl --out /kaggle/working/scam-classifier
+!python ml/train_transformer.py --test /content/test-real.jsonl --out /content/scam-classifier
 ```
+
+4. Export to an 8-bit ONNX file and upload it to the Hugging Face Hub (needs a free account and a token with write access):
+
+```
+!pip install -q onnx onnxruntime
+from huggingface_hub import notebook_login; notebook_login()
+!python ml/export_onnx.py --model /content/scam-classifier --out /content/scam-classifier-onnx --push <hf-user>/affittosicuro-scam-classifier
+```
+
+5. Set `MODEL_ID` in `src/lib/model.ts` to that repo name. The page then shows an "Ask the model" button,
+   which downloads the model once (about 135 MB) and runs it in the browser with Transformers.js.
 
 The test set of real messages is kept out of the repo (`data/private/`), because listing texts belong to their authors.
 

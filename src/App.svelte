@@ -3,6 +3,7 @@
   import type { CheckResult, PaymentMethod } from "./lib/rules/types";
   import { FINDING_TEXT, PAYMENT_OPTIONS, UI, type Lang } from "./lib/i18n";
   import { CITIES, marketRangeFor } from "./lib/omi";
+  import { MODEL_ID, scamProbability } from "./lib/model";
 
   let lang: Lang = $state(navigator.language.startsWith("it") ? "it" : "en");
   let text = $state("");
@@ -16,9 +17,24 @@
   let sizeM2: number | undefined = $state();
   let zones = $derived(CITIES.find((c) => c.city === city)?.zones ?? []);
   let result: CheckResult | null = $state(null);
+  let ai: "idle" | "loading" | "done" | "error" = $state("idle");
+  let aiPercent = $state(0);
+  let aiScore = $state(0);
+
+  async function askModel() {
+    ai = "loading";
+    try {
+      aiScore = await scamProbability(text, (p) => (aiPercent = p));
+      ai = "done";
+    } catch (error) {
+      console.error(error);
+      ai = "error";
+    }
+  }
 
   function runCheck(event: SubmitEvent) {
     event.preventDefault();
+    ai = "idle";
     result = checkListing({
       text,
       payment,
@@ -116,6 +132,26 @@
       </ul>
     </section>
 
+    {#if MODEL_ID}
+      <section class="ai">
+        <h2>{t("aiTitle")}</h2>
+        {#if ai === "idle"}
+          <p>{t("aiIntro")}</p>
+          <button onclick={askModel}>{t("aiButton")}</button>
+        {:else if ai === "loading"}
+          <p>{t("aiLoading")} {aiPercent}%</p>
+        {:else if ai === "done"}
+          <p>
+            <strong>{Math.round(aiScore * 100)}%</strong>
+            {t("aiResult")}
+          </p>
+        {:else}
+          <p>{t("aiError")}</p>
+          <button onclick={askModel}>{t("aiButton")}</button>
+        {/if}
+      </section>
+    {/if}
+
     <section>
       <h2>{t("nextSteps")}</h2>
       <ol>
@@ -211,6 +247,12 @@
   .low {
     background: #e3f3e6;
     color: #1d5a2b;
+  }
+  .ai {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px dashed currentColor;
+    border-radius: 0.5rem;
   }
   mark {
     margin-left: 0.3rem;
