@@ -60,6 +60,24 @@ tests/           tests for the rules engine
 4. AI reading of long chats with Cloudflare Workers AI (free tier)
 5. Share with students, collect feedback, tune the rules
 
+## Machine learning (work in progress)
+
+A text classifier that learns scam patterns from examples, to sit alongside the rules.
+
+```
+data/seed.jsonl               hand-written examples
+data/synthetic-batch1.jsonl   300 generated examples (ml/generate_batch1.py)
+ml/baseline.py                TF-IDF + logistic regression, scored against the rules
+ml/rules_predict.ts           runs the rules engine over a JSONL file
+```
+
+The test set of real messages is kept out of the repo (`data/private/`), because listing texts belong to their authors.
+
+```sh
+python -m venv .venv && .venv/bin/pip install -r ml/requirements.txt
+.venv/bin/python ml/baseline.py data/private/test-real.jsonl
+```
+
 ## Data
 
 Rent ranges: Agenzia Entrate, Osservatorio del Mercato Immobiliare (OMI), first half of 2026. Residential rent per m² per month, by OMI zone.
